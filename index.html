@@ -566,6 +566,15 @@ input::-webkit-calendar-picker-indicator{display:none!important}
 .ka-cfb{display:flex;gap:8px;justify-content:flex-end}
 .ka-cfb button{border:1px solid var(--line);background:var(--card,#fff);border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
 .ka-cfb .ka-cfy{background:#b3402f;border-color:#b3402f;color:#fff}
+.ka-gl{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:6px;padding-top:6px;border-top:1px dotted var(--line)}
+.ka-gl label{font-size:.85rem;display:flex;gap:8px;align-items:center}
+.ka-gl input{width:72px!important}
+#clf .btn{width:100%;border:0;cursor:pointer;font:inherit;font-weight:800;text-align:center}
+#clf input{margin:6px 0}
+#clpwf{max-width:420px;margin:40px auto;text-align:center}
+#clpwf input{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;margin:14px 0;text-align:center}
+#clpwf .btn{width:100%;border:0;cursor:pointer;font:inherit;font-weight:800;text-align:center}
+#clpe{color:#b3402b;min-height:1.4em;margin:12px 0 0;font-size:.95rem}
 #clcodef{max-width:420px;margin:40px auto;text-align:center}
 #clcodef input{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;margin:14px 0;text-align:center;letter-spacing:.05em}
 #clcodef .btn{width:100%;border:0;cursor:pointer;font:inherit;font-weight:800;text-align:center}
@@ -709,12 +718,22 @@ input::-webkit-calendar-picker-indicator{display:none!important}
 <div id="cl" role="dialog" aria-modal="true" aria-label="Sekce pro členy" hidden>
   <div class="w">
     <div class="clh"><strong>🔒 Sekce pro členy</strong><span><button type="button" id="cllock" hidden>Odhlásit</button><button type="button" id="clx" aria-label="Zavřít">✕</button></span></div>
-    <form id="clf" autocomplete="on">
+    <form id="clpwf" autocomplete="on">
       <h2>Jen pro členy</h2>
-      <p>Zadej e-mail, který máš u Kapytoly. Pošleme ti přihlašovací odkaz.</p>
-      <input type="email" id="clp" placeholder="E-mail" autocomplete="email" required>
-      <button class="btn" type="submit">Poslat přihlašovací odkaz</button>
+      <p>Zadej heslo pro členy Kapytoly.</p>
+      <input type="password" id="clpw" placeholder="Heslo" autocomplete="current-password" required>
+      <button class="btn" type="submit">Vstoupit</button>
+      <p id="clpe" role="alert"></p>
+      <button type="button" id="clmail" class="clback">Přihlásit e-mailem (admin, účetnictví, jádro)</button>
+    </form>
+    <form id="clf" autocomplete="on" hidden>
+      <h2>Jen pro členy</h2>
+      <p>Přihlášení pro admina, účetnictví a jádro.</p>
+      <input type="email" id="clp" placeholder="E-mail" autocomplete="username" required>
+      <input type="password" id="clp2" placeholder="Heslo" autocomplete="current-password" required>
+      <button class="btn" type="submit">Přihlásit se</button>
       <p id="cle" role="alert"></p>
+      <button type="button" id="clpwback" class="clback">← Zpět na heslo pro členy</button>
     </form>
     <form id="clcodef" autocomplete="off" hidden>
       <h2>Zkontroluj e-mail</h2>
@@ -784,6 +803,7 @@ function uid(){return 'x'+Math.random().toString(36).slice(2,8)}
 
 /* ---------- ukázková data ---------- */
 function nn(o){return Math.max(o.att.length,o.cnt||0)}
+function gst(o){return o.guests!==undefined?Math.max(0,+o.guests||0):Math.max(0,(+o.cnt||0)-o.att.length)}
 function rd(o){
   function dm(iso){var d=new Date(iso+'T12:00:00');return d.getDate()+'. '+(d.getMonth()+1)+'.'}
   function yr(iso){return ' <span class="yr">'+iso.slice(0,4)+'</span>'}
@@ -927,7 +947,7 @@ function rowsHtml(L,key,skip){
   return dl+'<div class="ka-cal'+(ADMIN?' ka-adm':'')+'"><div class="ka-ch"><span>Datum</span><span>Schůzka</span><span>Místo</span><span>Program</span><span>Jídlo</span><span>FB</span><span>Účast</span>'+(ADMIN?'<span></span>':'')+'</div>'+L.map(function(u,ix){
     if(skip&&skip(u))return '';
     var open=view.pres===u.id;
-    return (u.najem?'':'<div class="ka-cr"><span class="ka-cd">'+rd(u)+dpick(u,key,ix)+'</span><input class="ka-s ka-ed ka-cn" data-act="uname" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.name)+'" placeholder="Název schůzky"><input class="ka-s ka-ed ka-cl" data-act="uplace" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.place||'')+'" placeholder="místo">'+sel('ugp',ix,u.gProg)+sel('ugf',ix,u.gFood)+'<span class="ka-fb">'+(fbA(u)||'<input class="ka-s ka-ed" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="" placeholder="+" title="Vložit odkaz na FB událost">')+'</span><button type="button" class="ka-pb'+(open?' on':'')+'" data-act="pres" data-id="'+u.id+'">'+nn(u)+'</button>'+delBtn(key,ix)+(open?'<div class="ka-chk ka-cp"><label class="ka-fbl">FB událost <input class="ka-in" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.fb||'')+'" placeholder="vlož odkaz na událost"></label>'+S.members.map(function(m){return '<label><input type="checkbox" data-act="att" data-l="'+key+'" data-ix="'+ix+'" data-m="'+m.id+'"'+(u.att.indexOf(m.id)>=0?' checked':'')+'> '+esc(m.nick)+'</label>'}).join('')+'</div>':'')+'</div>')}).join('')+'</div>';
+    return (u.najem?'':'<div class="ka-cr"><span class="ka-cd">'+rd(u)+dpick(u,key,ix)+'</span><input class="ka-s ka-ed ka-cn" data-act="uname" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.name)+'" placeholder="Název schůzky"><input class="ka-s ka-ed ka-cl" data-act="uplace" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.place||'')+'" placeholder="místo">'+sel('ugp',ix,u.gProg)+sel('ugf',ix,u.gFood)+'<span class="ka-fb">'+(fbA(u)||'<input class="ka-s ka-ed" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="" placeholder="+" title="Vložit odkaz na FB událost">')+'</span><button type="button" class="ka-pb'+(open?' on':'')+'" data-act="pres" data-id="'+u.id+'">'+nn(u)+'</button>'+delBtn(key,ix)+(open?'<div class="ka-chk ka-cp"><label class="ka-fbl">FB událost <input class="ka-in" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.fb||'')+'" placeholder="vlož odkaz na událost"></label>'+S.members.map(function(m){return '<label><input type="checkbox" data-act="att" data-l="'+key+'" data-ix="'+ix+'" data-m="'+m.id+'"'+(u.att.indexOf(m.id)>=0?' checked':'')+'> '+esc(m.nick)+'</label>'}).join('')+'<div class="ka-gl"><label>Hosté (lidé mimo seznam členů) <input class="ka-in" type="number" min="0" data-act="guests" data-l="'+key+'" data-ix="'+ix+'" value="'+gst(u)+'"'+(ADMIN?'':' disabled')+'></label><span class="ka-muted">Celkem '+nn(u)+' lidí: '+u.att.length+' členů + '+gst(u)+' hostů</span></div></div>':'')+'</div>')}).join('')+'</div>';
 }
 function arch(k,title,fn){var o=view.arch&&view.arch[k];return '<button type="button" class="ka-ah'+(o?' on':'')+'" data-act="arch" data-k="'+k+'"><span>'+(o?'▾':'▸')+'</span> '+title+'</button>'+(o?fn():'')}
 function addForm(k){
@@ -1032,7 +1052,7 @@ function rDok(){
 var LOCKED={plan:1,vik:1,vyz:1,nab:1,dok:1};
 function rLocked(){return '<div class="ka-lock ka-lockmsg"><h3>🔒 Tato záložka je zatím zamknutá</h3><p class="ka-muted">Zatím je dostupná jen s admin přístupem.</p></div>'}
 
-var RO_EDIT=['planidea','plangar','uname','uplace','ugp','ugf','ufb','att','vyd','pri','nab','zap','choose','wf','watt','mf'],RO_BTN=['evaluate','unevaluate','demovotes','clearvotes','fillplan','reset','wknew','nabadd','nabdel','dokadd','dokdel','delm','del','vyedit','vyopen','vxopen','vxsave','addopen'];
+var RO_EDIT=['planidea','plangar','uname','uplace','ugp','ugf','ufb','att','guests','vyd','pri','nab','zap','choose','wf','watt','mf'],RO_BTN=['evaluate','unevaluate','demovotes','clearvotes','fillplan','reset','wknew','nabadd','nabdel','dokadd','dokdel','delm','del','vyedit','vyopen','vxopen','vxsave','addopen'];
 function applyRO(){
   root.classList.toggle('ka-ro',!ADMIN);
   if(ADMIN)return;
@@ -1163,7 +1183,8 @@ function onChange(e){
     case'uplace':LL[ix].place=t.value;break;
     case'ugp':LL[ix].gProg=t.value;break;
     case'ugf':LL[ix].gFood=t.value;break;
-    case'att':var u=LL[ix],p=u.att.indexOf(t.dataset.m);if(t.checked&&p<0)u.att.push(t.dataset.m);if(!t.checked&&p>=0)u.att.splice(p,1);break;
+    case'att':var u=LL[ix],p=u.att.indexOf(t.dataset.m),g0=gst(u);if(t.checked&&p<0)u.att.push(t.dataset.m);if(!t.checked&&p>=0)u.att.splice(p,1);u.guests=g0;u.cnt=u.att.length+g0;break;
+    case'guests':var ug=LL[ix];ug.guests=Math.max(0,Math.round(+t.value||0));ug.cnt=ug.att.length+ug.guests;var pbn=root.querySelector('.ka-pb[data-id="'+ug.id+'"]');if(pbn)pbn.textContent=nn(ug);var sp=t.parentNode.nextSibling;if(sp)sp.textContent='Celkem '+nn(ug)+' lidí: '+ug.att.length+' členů + '+ug.guests+' hostů';break;
     case'vyd':(t.dataset.l==='w'?S.weekends:S.past)[ix].vydaje=+t.value||0;break;
     case'pri':(t.dataset.l==='w'?S.weekends:S.past)[ix].prijmy=+t.value||0;break;
     case'nab':S.members[ix].nabito=+t.value||0;break;
@@ -1194,11 +1215,13 @@ window.KAPP={
 
 (function(){
 var SB_URL='https://lhamgknpeewgrbazoyxw.supabase.co',SB_KEY='sb_publishable_JHbfFmveti7_tZsxIdMxBQ__8dPQ5qI';
-var ov=document.getElementById('cl'),f=document.getElementById('clf'),pi=document.getElementById('clp'),er=document.getElementById('cle'),ct=document.getElementById('clc'),lk=document.getElementById('cllock'),ex=document.getElementById('clx'),cf=document.getElementById('clcodef'),cc=document.getElementById('clcode');
+var SHARED='clenove@kapytola.cz',modeEmail=false;
+var pi2=document.getElementById('clp2'),pw=document.getElementById('clpwf'),pwi=document.getElementById('clpw'),pwe=document.getElementById('clpe'),ov=document.getElementById('cl'),f=document.getElementById('clf'),pi=document.getElementById('clp'),er=document.getElementById('cle'),ct=document.getElementById('clc'),lk=document.getElementById('cllock'),ex=document.getElementById('clx'),cf=document.getElementById('clcodef'),cc=document.getElementById('clcode');
 if(!ov)return;ov.hidden=false;
 var SK='kap-sess',started=false,pendingEmail='';
-function getSess(){try{return JSON.parse(localStorage.getItem(SK))}catch(e){return null}}
-function setSess(s){try{if(s)localStorage.setItem(SK,JSON.stringify(s));else localStorage.removeItem(SK)}catch(e){}}
+var MEMS=null;
+function getSess(){try{var v=JSON.parse(localStorage.getItem(SK));if(v)return v}catch(e){}return MEMS}
+function setSess(s){MEMS=s||null;try{if(s)localStorage.setItem(SK,JSON.stringify(s));else localStorage.removeItem(SK)}catch(e){}}
 function raw(method,path,body,tok,extra){
   var h={'apikey':SB_KEY,'Content-Type':'application/json'};if(tok)h['Authorization']='Bearer '+tok;
   if(extra)Object.keys(extra).forEach(function(k){h[k]=extra[k]});
@@ -1218,20 +1241,21 @@ function token(){var s=getSess();if(!s)return Promise.reject(new Error('Nejsi p�
 function rest(method,path,body,extra){
   return token().then(function(tk){return raw(method,'/rest/v1'+path,body,tk,extra).catch(function(e){
     if(e.status===401){return refresh().then(function(n){return raw(method,'/rest/v1'+path,body,n.access_token,extra)})}throw e})})}
-function msg(t,ok){er.textContent=t;er.style.color=ok?'#1f7a4d':''}
-function show(){ct.hidden=false;f.hidden=true;cf.hidden=true;lk.hidden=false}
+function msg(t,ok){er.textContent=t;er.style.color=ok?'#1f7a4d':'';pwe.textContent=t;pwe.style.color=ok?'#1f7a4d':''}
+function showLogin(){ct.hidden=true;lk.hidden=true;cf.hidden=true;pw.hidden=modeEmail;f.hidden=!modeEmail}
+function show(){ct.hidden=false;f.hidden=true;pw.hidden=true;cf.hidden=true;lk.hidden=false}
 function lock(){
   var s=getSess();if(s)raw('POST','/auth/v1/logout',{},s.access_token).catch(function(){});
   setSess(null);started=false;if(window.KAPP&&KAPP.stop)KAPP.stop();
-  ct.innerHTML='';ct.hidden=true;f.hidden=false;cf.hidden=true;lk.hidden=true;pi.value='';msg('')}
+  ct.innerHTML='';modeEmail=false;showLogin();pi.value='';pwi.value='';msg('')}
 function begin(){
   if(started)return;
   token().then(function(){return rest('POST','/rpc/kap_role',{})}).then(function(role){
-    if(!role){setSess(null);ct.hidden=true;f.hidden=false;lk.hidden=true;msg('Tento účet zatím nemá přístup. Napiš adminovi, ať ti ho přidá.');return}
+    if(!role){setSess(null);showLogin();msg('Tento účet zatím nemá přístup. Napiš adminovi, ať ti ho přidá.');return}
     started=true;ct.innerHTML='<div id="ka-root"></div>';show();
     var s=getSess();KAPP.init(ct.querySelector('#ka-root'),{role:role,email:s.email,rest:rest})
   }).catch(function(e){
-    ct.hidden=true;f.hidden=false;lk.hidden=true;
+    showLogin();
     if(getSess())msg('Přihlášení se nepodařilo dokončit: '+e.message);else msg('')})}
 function fromHash(){
   var h=location.hash;if(h.indexOf('access_token=')<0)return Promise.resolve(false);
@@ -1241,18 +1265,19 @@ function fromHash(){
   return raw('GET','/auth/v1/user',undefined,q.access_token).then(function(u){setSess(mkSess({access_token:q.access_token,refresh_token:q.refresh_token,expires_in:q.expires_in,expires_at:q.expires_at?+q.expires_at:0},u.email));return true},function(){return false})}
 function redirectUrl(){return /^https?:/.test(location.protocol)?location.origin+location.pathname:'https://kapytola.cz/'}
 f.addEventListener('submit',function(e){
-  e.preventDefault();msg('');var em=pi.value.trim().toLowerCase();if(!em)return;var b=f.querySelector('button');b.disabled=true;
-  raw('POST','/rest/v1/rpc/kap_can_login',{e:em}).then(function(ok){
-    if(!ok)throw new Error('Tento e-mail nemá přístup. Napiš adminovi, ať ti ho přidá.');
-    return raw('POST','/auth/v1/otp?redirect_to='+encodeURIComponent(redirectUrl()),{email:em,create_user:true})
-  }).then(function(){pendingEmail=em;f.hidden=true;cf.hidden=false;cc.value='';document.getElementById('clsent').textContent='Poslali jsme e-mail na '+em+'. Otevři v něm odkaz (nejlépe na tomto zařízení), nebo sem opiš kód z e-mailu.';setTimeout(function(){cc.focus()},50)}
-  ,function(e2){msg(e2.message)}).then(function(){b.disabled=false})});
+  e.preventDefault();msg('');var em=pi.value.trim().toLowerCase(),p=pi2.value;if(!em||!p)return;var b=f.querySelector('button[type=submit]');b.disabled=true;
+  raw('POST','/auth/v1/token?grant_type=password',{email:em,password:p}).then(function(j){setSess(mkSess(j,em));pi2.value='';begin()},function(e2){msg(e2.status===400||e2.status===401?'Špatný e-mail nebo heslo.':('Přihlášení se nepodařilo: '+e2.message))}).then(function(){b.disabled=false})});
+pw.addEventListener('submit',function(e){
+  e.preventDefault();msg('');var p=pwi.value;if(!p)return;var b=pw.querySelector('button[type=submit]');b.disabled=true;
+  raw('POST','/auth/v1/token?grant_type=password',{email:SHARED,password:p}).then(function(j){setSess(mkSess(j,SHARED));pwi.value='';begin()},function(e2){msg(e2.status===400||e2.status===401?'Špatné heslo.':('Přihlášení se nepodařilo: '+e2.message))}).then(function(){b.disabled=false})});
+document.getElementById('clmail').onclick=function(){modeEmail=true;msg('');showLogin();setTimeout(function(){pi.focus()},50)};
+document.getElementById('clpwback').onclick=function(){modeEmail=false;msg('');showLogin();setTimeout(function(){pwi.focus()},50)};
 cf.addEventListener('submit',function(e){
   e.preventDefault();var code=cc.value.replace(/\s+/g,'');if(!code)return;var b=cf.querySelector('button[type=submit]');b.disabled=true;
   raw('POST','/auth/v1/verify',{type:'email',email:pendingEmail,token:code}).then(function(j){setSess(mkSess(j,pendingEmail));begin()},function(e2){document.getElementById('clcerr').textContent='Kód nesedí nebo vypršel.'}).then(function(){b.disabled=false})});
 document.getElementById('clback').onclick=function(){cf.hidden=true;f.hidden=false;document.getElementById('clcerr').textContent=''};
 function open(){ov.classList.add('on');document.body.style.overflow='hidden';ov.scrollTop=0;
-  fromHash().then(function(){if(getSess())begin();else setTimeout(function(){pi.focus()},50)})}
+  fromHash().then(function(){if(getSess())begin();else setTimeout(function(){(modeEmail?pi:pwi).focus()},50)})}
 function close(){ov.classList.remove('on');document.body.style.overflow='';if(location.hash==='#clenove'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}}
 lk.onclick=lock;ex.onclick=close;
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ov.classList.contains('on')&&!document.fullscreenElement)close()});
