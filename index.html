@@ -569,6 +569,72 @@ input::-webkit-calendar-picker-indicator{display:none!important}
 .ka-gl{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:6px;padding-top:6px;border-top:1px dotted var(--line)}
 .ka-gl label{font-size:.85rem;display:flex;gap:8px;align-items:center}
 .ka-gl input{width:72px!important}
+.ka-gn{flex-basis:100%;font-size:.78rem}
+.ka-flt{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:12px}
+.ka-flt label{display:flex;gap:6px;align-items:center;font-size:.85rem}
+.ka-flt select{padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.85rem}
+.ka-gbtn{background:transparent;border:1px solid transparent;font:inherit;font-size:.82rem;line-height:1.2;text-align:left;cursor:pointer;padding:3px 4px;color:inherit;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ka-gbtn:hover{text-decoration:underline}
+.ka-gtx{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ka-gpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px 12px;margin:10px 0;max-height:50vh;overflow:auto;text-align:left}
+.ka-gpg label{display:flex;gap:6px;align-items:center;font-size:.9rem}
+.ka-gpp{max-width:560px;width:92vw}
+.ka-gpq{width:100%;box-sizing:border-box;margin:6px 0}
+.ka-gpo{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.88rem;margin-bottom:8px;text-align:left}
+.ka-gc{display:inline-block;background:rgba(43,107,100,.07);border-radius:6px;padding:0 6px;margin-right:4px;font-size:.78rem;line-height:1.35}
+.ka-gc.ka-g1{background:rgba(43,107,100,.16)}
+.ka-gc.ka-gx{background:transparent;border:1px dashed var(--line);padding:0 5px}
+.ka-agb{grid-column:1/-1;display:flex;flex-direction:column;gap:4px}
+.ka-agl{font-size:.8rem;font-weight:700}
+.ka-agc{display:flex;flex-wrap:wrap;gap:4px}
+.ka-agr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.ka-agr select,.ka-agr input{padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.85rem}
+.ka-gcx{background:none;border:0;cursor:pointer;color:inherit;font:inherit;padding:0 0 0 2px;opacity:.7}
+.ka-xd{padding:2px 2px;font-size:.78rem}
+.ka-vyi{display:block;margin:10px 0 6px;background:none;border:0;font:inherit;font-weight:700;font-size:.85rem;color:var(--muted);cursor:pointer;padding:0}
+.ka-lnk{background:none;border:0;text-decoration:underline;cursor:pointer;font:inherit;color:inherit}
+.ka-ac.ka-acu .ka-ach,.ka-ac.ka-acu .ka-acr{grid-template-columns:120px minmax(0,1fr) 52px 74px 74px 86px 96px 104px}
+.ka-ac.ka-acu.ka-adm3 .ka-ach,.ka-ac.ka-acu.ka-adm3 .ka-acr{grid-template-columns:120px minmax(0,1fr) 52px 74px 74px 86px 96px 104px 60px}
+@media(max-width:700px){
+.ka-ac.ka-acu .ka-acr{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ka-ac.ka-acu.ka-adm3 .ka-acr{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr) minmax(0,.6fr)}
+.ka-ac.ka-acu .ka-acr .ka-cd{grid-column:1/2}
+.ka-ac.ka-acu .ka-acr .ka-an2{grid-column:2/4}
+.ka-ac.ka-acu.ka-adm3 .ka-acr .ka-an2{grid-column:2/3}
+.ka-ac.ka-acu.ka-adm3 .ka-acr .ka-acx{grid-column:3;grid-row:1;justify-self:end}
+}
+.ka-acr.ka-inc{background:rgba(214,150,30,.18);box-shadow:inset 3px 0 0 #d68f1e}
+.ka-incb{display:inline-block;font-size:.68rem;font-weight:700;color:#8a5a00;background:rgba(214,150,30,.25);border-radius:6px;padding:0 6px;margin-left:6px;white-space:nowrap}
+.ka-vyc{margin-top:10px}
+.ka-wait{padding:10px 12px}
+.ka-wrow{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;text-align:left;background:transparent;border:0;border-top:1px solid var(--line);padding:7px 4px;font:inherit;font-size:.88rem;color:var(--text);cursor:pointer}
+.ka-wrow:hover{background:rgba(43,107,100,.08)}
+.ka-wd{font-weight:700;font-size:.8rem}
+.ka-wn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ka-wa{font-size:.8rem;color:var(--muted)}
+@media(max-width:700px){
+.ka-cal .ka-cr .ka-cd{grid-column:1/3;grid-row:1}
+.ka-cal .ka-cr .ka-cn{grid-column:3/5;grid-row:1}
+.ka-cal[data-fk=u] .ka-cr .ka-cn{grid-column:3/6}
+.ka-cal .ka-cr .ka-fb{grid-column:5;grid-row:1}
+.ka-cal[data-fk=u] .ka-cr .ka-fb{grid-column:6}
+.ka-cal .ka-cr .ka-pb{grid-column:6;grid-row:1}
+.ka-cal .ka-cr .ka-cl{grid-column:1/3;grid-row:2}
+.ka-cal .ka-cr .ka-g-gp{grid-column:3/5;grid-row:2;min-width:0}
+.ka-cal .ka-cr .ka-g-gf{grid-column:5/7;grid-row:2;min-width:0}
+.ka-cal .ka-cr .ka-gbtn,.ka-cal .ka-cr .ka-gtx{white-space:normal}
+.ka-cal.ka-adm .ka-cr .ka-del{grid-column:7;grid-row:1}
+}
+.ka-fhs{display:flex;align-items:center;gap:4px;white-space:nowrap;min-width:0}
+.ka-fsel{font:inherit;font-size:.72rem;text-transform:none;letter-spacing:0;width:84px;padding:0 2px;border:1px solid var(--line);border-radius:5px;background:var(--card);color:var(--text)}
+.ka-fh{white-space:nowrap;line-height:inherit;background:none;border:0;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer;padding:0}
+.ka-fh i{font-style:normal;opacity:.6;font-size:.8em}
+.ka-fh:hover{text-decoration:underline}
+.ka-fon{color:var(--accent,#b8402e);font-weight:700}
+.ka-pn{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 8px;margin:4px 0 2px}
+.ka-nm{display:inline-block;padding:3px 11px;border-radius:99px;background:rgba(43,106,100,.13);font-size:.85rem;font-weight:600}
+.ka-sm{font-size:.85rem}
+.ka-cp input[disabled]{cursor:default}
 #clf .btn{width:100%;border:0;cursor:pointer;font:inherit;font-weight:800;text-align:center}
 #clf input{margin:6px 0}
 #clpwf{max-width:420px;margin:40px auto;text-align:center}
@@ -829,7 +895,7 @@ function idnum(x){var n=parseInt(String(x.id).replace(/\D/g,''),10);return isNaN
 function sortAll(){
   S.members.sort(function(a,b){return idnum(a)-idnum(b)});
   var cmp=function(d){return function(a,b){return a.date<b.date?-d:a.date>b.date?d:idnum(a)-idnum(b)}};
-  S.past.sort(cmp(1));S.weekends.sort(cmp(1));S.upcoming.sort(cmp(-1))}
+  S.past.sort(cmp(-1));S.weekends.sort(cmp(-1));S.upcoming.sort(cmp(1))}
 function putKey(key,json){var p=kparts(key),c=p[0],id=p[1],v=JSON.parse(json);
   if(ALLCOLL.indexOf(c)>=0){var L=S[c],ix=-1;L.forEach(function(x,i){if(x.id===id)ix=i});if(ix>=0)L[ix]=v;else L.push(v)}
   else S[id]=v.v}
@@ -895,6 +961,23 @@ function bgPull(){
   pull(false).then(function(ch){if(ch)render()},function(){})}
 
 function mem(id){return S.members.filter(function(m){return m.id===id})[0]}
+function gids(o,f){var a=o[f==='gProg'?'gpI':'gfI'];return a?a.slice():[]}
+function gk(f){return f==='gProg'?['gpI','gpX','gpU']:['gfI','gfX','gfU']}
+function garr(o,k){var v=o[k];return Array.isArray(v)?v:(v?String(v).split(/\s*(?:\+|,)\s*/):[])}
+function gspec(t){return /^(host|hosté|všichni|vlastní jídlo|táta)$/i.test(t)}
+function gparts(o,f){var K=gk(f),n=[];(o[K[0]]||[]).forEach(function(id){var m=mem(id);if(m)n.push({t:m.status==='former'?'bývalý člen':m.nick,x:m.status==='former'})});garr(o,K[2]).concat(garr(o,K[1])).forEach(function(t){n.push({t:t,x:true})});return n}
+function gtxt(o,f){var K=gk(f);if(o[K[0]]===undefined)return o[f]||'';return gparts(o,f).map(function(p){return p.t}).join(', ')}
+function gnorm(x){return String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function gpFilter(){var q=gnorm(view.gpq),ls=document.querySelectorAll('.ka-gpg label');for(var i=0;i<ls.length;i++)ls[i].style.display=(!q||(ls[i].getAttribute('data-s')||'').indexOf(q)>=0)?'':'none'}
+function gpBind(){var q=document.querySelector('.ka-gpq');if(!q)return;q.addEventListener('input',function(){view.gpq=q.value;gpFilter()});gpFilter();try{q.focus({preventScroll:true})}catch(e){}}
+function gfilt(k){view.fl=view.fl||{};return view.fl[k]||(view.fl[k]={att:'',gp:'',gf:''})}
+function gpass(o,k){var f=gfilt(k);if(f.att&&(o.att||[]).indexOf(f.att)<0)return false;if(f.gp&&gids(o,'gProg').indexOf(f.gp)<0)return false;if(f.gf&&gids(o,'gFood').indexOf(f.gf)<0)return false;return true}
+function gchips(u,f){var K=gk(f);if(u[K[0]]===undefined)return esc(u[f]||'');return gparts(u,f).map(function(p,i){return '<span class="ka-gc'+(p.x?' ka-gx':'')+(i===0?' ka-g1" title="hlavní garant':'')+'">'+esc(p.t)+'</span>'}).join('')}
+function gcell(u,key,ix,f){var t=gtxt(u,f),c=gchips(u,f);return ADMIN?'<button type="button" class="ka-s ka-gbtn ka-g-'+(f==='gProg'?'gp':'gf')+'" title="'+esc(t)+'" data-act="gpopen" data-l="'+key+'" data-ix="'+ix+'" data-f="'+f+'">'+(c||'<span class="ka-muted">vybrat</span>')+'</button>':'<span class="ka-s ka-gtx ka-g-'+(f==='gProg'?'gp':'gf')+'" title="'+esc(t)+'">'+c+'</span>'}
+function gpPopup(){var k=view.gpk,L=k.l==='p'?S.past:k.l==='w'?S.weekends:S.upcoming,o=L[k.ix];if(!o)return '';var K=gk(k.f),ids=gids(o,k.f),oth=[];ids.forEach(function(id){var m=mem(id);if(m&&m.status==='former')oth.push({t:'i',v:id,l:'bývalý člen'})});garr(o,K[2]).forEach(function(t){oth.push({t:'u',v:t,l:t})});garr(o,K[1]).forEach(function(t){oth.push({t:'x',v:t,l:t})});var ms=live().slice().sort(function(a,b){return a.nick.localeCompare(b.nick,'cs')});return '<div class="ka-cfw"><div class="ka-cf ka-gpp" role="dialog"><p><b>'+(k.f==='gProg'?'Garant programu':'Garant jídla')+'</b> · '+esc(o.name)+'</p><input type="text" class="ka-gpq ka-in" placeholder="Hledat v kontaktech…" value="'+esc(view.gpq||'')+'" autocomplete="off"><div class="ka-gpg">'+ms.map(function(m){return '<label data-s="'+esc(gnorm(m.nick+' '+m.name))+'"><input type="checkbox" data-act="gpck" data-l="'+k.l+'" data-ix="'+k.ix+'" data-f="'+k.f+'" data-m="'+m.id+'"'+(ids.indexOf(m.id)>=0?' checked':'')+'> '+esc(m.nick)+'</label>'}).join('')+'</div>'+(oth.length?'<p class="ka-muted">Text mimo kontakty:</p><div class="ka-gpo">'+oth.map(function(x){return '<span>'+esc(x.l)+' <button type="button" class="ka-lnk" data-act="gpxdel" data-t="'+x.t+'" data-v="'+esc(x.v)+'">odebrat</button></span>'}).join('')+'</div>':'')+'<div class="ka-agr"><input type="text" id="ka-gpx" placeholder="host / jiné jméno (mimo kontakty)"><button type="button" class="ka-addb" data-act="gpxadd">+ přidat</button></div><div class="ka-cfb"><button type="button" class="ka-cfy" data-act="gpdone">Hotovo</button></div></div></div>'}
+function fbar(key){var f=gfilt(key),op=(view.fo||{})[key]||{},ms=live().slice().sort(function(a,b){return a.nick.localeCompare(b.nick,'cs')});var L={att:'Byl na schůzce',gp:'Garant programu',gf:'Garant jídla'},o='';['att','gp','gf'].forEach(function(k){if(!op[k]&&!f[k])return;o+='<label>'+L[k]+'<select data-act="flt" data-l="'+key+'" data-f="'+k+'"><option value="">kdokoli</option>'+ms.map(function(m){return '<option value="'+m.id+'"'+(f[k]===m.id?' selected':'')+'>'+esc(m.nick)+'</option>'}).join('')+'</select></label>'});if(!o)return '';return '<div class="ka-card ka-flt"><b>Filtr</b>'+o+'<button type="button" class="ka-addb" data-act="fltclear" data-l="'+key+'">Zrušit filtry</button></div>'}
+function live(){return S.members.filter(function(m){return m.status!=='former'})}
+function attSplit(o){var ina=0,frm=0;(o.att||[]).forEach(function(id){var m=mem(id);if(!m||m.status==='former')frm++;else if(!active(id))ina++});return {ina:ina,frm:frm}}
 function nick(id){var m=mem(id);return m?m.nick:'?'}
 function active(mid){var d=new Date();d.setMonth(d.getMonth()-3);var from=d.toISOString().slice(0,10),to=new Date().toISOString().slice(0,10);var n=S.past.filter(function(p){return !p.najem&&p.date>=from&&p.date<=to&&p.att.indexOf(mid)>=0}).length;return n>=2}
 function score(ideaId){var v=[];Object.keys(S.votes).forEach(function(u){if(S.votes[u][ideaId])v.push(S.votes[u][ideaId])});return {n:v.length,avg:v.length?v.reduce(function(a,b){return a+b},0)/v.length:0,threes:v.filter(function(x){return x===3}).length}}
@@ -910,20 +993,20 @@ function rPlan(){
   var h=seg('plan',[['hlasovani','Hlasování'],['projektor','Projektor'],['sprava','Správa']]);
   if(view.plan==='hlasovani'){
     var mine=S.votes[S.me]||{};var cnt=Object.keys(mine).length;
-    h+='<div class="ka-card"><label class="ka-lab">Hlasuješ jako <select data-act="me">'+S.members.map(function(m){return '<option value="'+m.id+'"'+(m.id===S.me?' selected':'')+'>'+esc(m.nick)+'</option>'}).join('')+'</select></label><p class="ka-muted">Hlasy jsou tajné. Ostatní je neuvidí a ty uvidíš výsledky až po vyhodnocení. Ohodnoceno: <b>'+cnt+' z '+S.ideas.length+'</b>.</p><p class="ka-leg"><span>1 = nechci</span><span>2 = může být</span><span>3 = chci moc</span></p></div>';
+    h+='<div class="ka-card"><label class="ka-lab">Hlasuješ jako <select data-act="me">'+live().map(function(m){return '<option value="'+m.id+'"'+(m.id===S.me?' selected':'')+'>'+esc(m.nick)+'</option>'}).join('')+'</select></label><p class="ka-muted">Hlasy jsou tajné. Ostatní je neuvidí a ty uvidíš výsledky až po vyhodnocení. Ohodnoceno: <b>'+cnt+' z '+S.ideas.length+'</b>.</p><p class="ka-leg"><span>1 = nechci</span><span>2 = může být</span><span>3 = chci moc</span></p></div>';
     h+='<div class="ka-list">'+S.ideas.map(function(i){var v=mine[i.id]||0;return '<div class="ka-row ka-idea"><div class="ka-t"><span class="ka-n">'+esc(i.name)+'</span><span class="ka-d">'+esc(i.tag)+' · loni Ø '+dc(i.hist['2026'])+' · předloni Ø '+dc(i.hist['2025'])+'</span></div><div class="ka-rate">'+[1,2,3].map(function(n){return '<button type="button" class="'+(v===n?'on r'+n:'')+'" data-act="vote" data-i="'+i.id+'" data-n="'+n+'" aria-label="'+n+'">'+n+'</button>'}).join('')+'</div></div>'}).join('')+'</div>';
   }else if(view.plan==='projektor'){
     h+='<div class="ka-proj" id="kaproj"><div class="ka-pbar"><b>Návrh schůzek</b><button type="button" data-act="fs">Celá obrazovka</button></div>';
     h+='<div class="ka-tw"><table class="ka-table ka-big"><thead><tr><th>Datum</th><th>Schůzka</th><th>Garant</th></tr></thead><tbody>'+S.plan.map(function(p){var idea=S.ideas.filter(function(i){return i.id===p.idea})[0];return '<tr><td>'+dow(p.date)+' '+fd(p.date)+'</td><td>'+(idea?esc(idea.name):'<span class="ka-muted">volné</span>')+'</td><td>'+(p.garant?esc(p.garant):'–')+'</td></tr>'}).join('')+'</tbody></table></div>';
-    h+='<div class="ka-pbar"><b>Nápady a hlasování</b><span class="ka-muted">'+(S.evaluated?'Vyhodnoceno':'Hlasovalo '+voters()+' z '+S.members.length+' lidí')+'</span></div>';
+    h+='<div class="ka-pbar"><b>Nápady a hlasování</b><span class="ka-muted">'+(S.evaluated?'Vyhodnoceno':'Hlasovalo '+voters()+' z '+live().length+' lidí')+'</span></div>';
     var rows=S.ideas.map(function(i){return {i:i,s:score(i.id)}});if(S.evaluated)rows.sort(function(a,b){return b.s.avg-a.s.avg});
     h+='<div class="ka-tw"><table class="ka-table ka-big"><thead><tr><th>Nápad</th><th>Druh</th><th>Loni</th>'+(S.evaluated?'<th>Ø hlasů</th><th>Trojek</th>':'')+'</tr></thead><tbody>'+rows.map(function(r){var ch=S.chosen.indexOf(r.i.id)>=0;return '<tr class="'+(ch?'ka-chosen':'')+'"><td>'+(ch?'✔ ':'')+esc(r.i.name)+'</td><td>'+esc(r.i.tag)+'</td><td>Ø '+dc(r.i.hist['2026'])+'</td>'+(S.evaluated?'<td>'+r.s.avg.toFixed(2).replace('.',',')+'</td><td>'+r.s.threes+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div></div>';
   }else{
-    h+='<div class="ka-card"><p><b>Správa hlasování</b></p><p class="ka-muted">Hlasovalo '+voters()+' z '+S.members.length+' lidí. '+(S.evaluated?'Hlasování je vyhodnocené.':'Čeká na vyhodnocení.')+'</p><div class="ka-btns">';
+    h+='<div class="ka-card"><p><b>Správa hlasování</b></p><p class="ka-muted">Hlasovalo '+voters()+' z '+live().length+' lidí. '+(S.evaluated?'Hlasování je vyhodnocené.':'Čeká na vyhodnocení.')+'</p><div class="ka-btns">';
     h+=S.evaluated?'<button type="button" data-act="unevaluate">Zrušit vyhodnocení</button>':'<button type="button" class="pri" data-act="evaluate">Vyhodnotit hlasování</button>';
     h+='<button type="button" data-act="demovotes">Přidat ukázkové hlasy ostatních</button><button type="button" data-act="clearvotes">Smazat všechny hlasy</button></div></div>';
     if(S.evaluated){h+='<div class="ka-card"><p><b>Výběr schůzek</b></p><p class="ka-muted">Zaškrtni nápady, které chceš dát do plánu. Doporučená trojka nahoře je předvybraná.</p><div class="ka-chk">'+S.ideas.map(function(i){return {i:i,s:score(i.id)}}).sort(function(a,b){return b.s.avg-a.s.avg}).map(function(r){return '<label><input type="checkbox" data-act="choose" data-i="'+r.i.id+'"'+(S.chosen.indexOf(r.i.id)>=0?' checked':'')+'> '+esc(r.i.name)+' <span class="ka-muted">Ø '+r.s.avg.toFixed(2).replace('.',',')+'</span></label>'}).join('')+'</div><div class="ka-btns"><button type="button" class="pri" data-act="fillplan">Doplnit vybrané do plánu</button></div></div>'}
-    h+='<div class="ka-card"><p><b>Plán schůzek (tabulka na projektor)</b></p><div class="ka-tw"><table class="ka-table"><thead><tr><th>Datum</th><th>Schůzka</th><th>Garant</th></tr></thead><tbody>'+S.plan.map(function(p,ix){return '<tr><td>'+dow(p.date)+' '+fd(p.date)+'</td><td><select data-act="planidea" data-ix="'+ix+'"><option value="">– volné –</option>'+S.ideas.map(function(i){return '<option value="'+i.id+'"'+(p.idea===i.id?' selected':'')+'>'+esc(i.name)+'</option>'}).join('')+'</select></td><td><select data-act="plangar" data-ix="'+ix+'"><option value="">–</option>'+S.members.map(function(m){return '<option'+(p.garant===m.nick?' selected':'')+'>'+esc(m.nick)+'</option>'}).join('')+'</select></td></tr>'}).join('')+'</tbody></table></div></div>';
+    h+='<div class="ka-card"><p><b>Plán schůzek (tabulka na projektor)</b></p><div class="ka-tw"><table class="ka-table"><thead><tr><th>Datum</th><th>Schůzka</th><th>Garant</th></tr></thead><tbody>'+S.plan.map(function(p,ix){return '<tr><td>'+dow(p.date)+' '+fd(p.date)+'</td><td><select data-act="planidea" data-ix="'+ix+'"><option value="">– volné –</option>'+S.ideas.map(function(i){return '<option value="'+i.id+'"'+(p.idea===i.id?' selected':'')+'>'+esc(i.name)+'</option>'}).join('')+'</select></td><td><select data-act="plangar" data-ix="'+ix+'"><option value="">–</option>'+live().map(function(m){return '<option'+(p.garant===m.nick?' selected':'')+'>'+esc(m.nick)+'</option>'}).join('')+'</select></td></tr>'}).join('')+'</tbody></table></div></div>';
   }
   return h;
 }
@@ -941,27 +1024,35 @@ function dpick(o,key,ix){if(!ADMIN)return '';
   var b='<input type="date" class="ka-dp'+(key==='w'?' ka-dp1':'')+'" data-act="udate" data-l="'+key+'" data-ix="'+ix+'" data-f="date" value="'+(o.date||'')+'" title="Změnit datum">';
   if(key==='w')b+='<input type="date" class="ka-dp ka-dp2" data-act="udate" data-l="'+key+'" data-ix="'+ix+'" data-f="end" value="'+(o.end||o.date||'')+'" title="Změnit konec">';
   return b}
+function fh(key,f,t){var fl=gfilt(key),op=((view.fo||{})[key]||{})[f],ms=live().slice().sort(function(a,b){return a.nick.localeCompare(b.nick,'cs')});var sl=(op||fl[f])?'<select class="ka-fsel" data-act="flt" data-l="'+key+'" data-f="'+f+'"><option value="">kdokoli</option>'+ms.map(function(m){return '<option value="'+m.id+'"'+(fl[f]===m.id?' selected':'')+'>'+esc(m.nick)+'</option>'}).join('')+'</select>':'';return '<span class="ka-fhs"><button type="button" class="ka-fh'+(fl[f]?' ka-fon':'')+'" data-act="fopen" data-l="'+key+'" data-f="'+f+'" title="Filtrovat">'+t+' <i>'+(fl[f]?'●':'▾')+'</i></button>'+sl+'</span>'}
+function fixCols(){var mob=window.matchMedia&&window.matchMedia('(max-width:700px)').matches;var ts=document.querySelectorAll('.ka-cal[data-fk]');for(var i=0;i<ts.length;i++){var t=ts[i],hd=t.querySelector('.ka-ch');if(!hd)continue;var open=hd.querySelectorAll('.ka-fsel'),noAtt=t.getAttribute('data-fk')==='u'&&!mob;if(!open.length&&!noAtt)continue;var cols=getComputedStyle(hd).gridTemplateColumns.split(' ').map(parseFloat);if(cols.length<6)continue;var extra=0;if(!mob)for(var j=0;j<open.length;j++){var sp=open[j].parentNode,ix=Array.prototype.indexOf.call(hd.children,sp),need=sp.firstChild.offsetWidth+92,add=need-cols[ix];if(add>0){cols[ix]+=add;extra+=add}}cols[1]=Math.max(60,cols[1]-extra);if(noAtt&&cols.length>=7){cols[1]+=cols[6]+6;cols.splice(6,1)}if(mob&&!noAtt)continue;var tpl=cols.map(function(c){return c+'px'}).join(' ');hd.style.setProperty('grid-template-columns',tpl,'important');var rs=t.querySelectorAll('.ka-cr');for(var k=0;k<rs.length;k++)rs[k].style.setProperty('grid-template-columns',tpl,'important')}}
 function rowsHtml(L,key,skip){
-  var dl='<datalist id="ka-places"><option value="Klubovna"><option value="Venku"><option value="Online"></datalist><datalist id="ka-nicks">'+S.members.map(function(m){return '<option value="'+esc(m.nick)+'">'}).join('')+'</datalist>';
+  var dl='<datalist id="ka-places"><option value="Klubovna"><option value="Venku"><option value="Online"></datalist><datalist id="ka-nicks">'+live().map(function(m){return '<option value="'+esc(m.nick)+'">'}).join('')+'</datalist>';
   function sel(act,ix,v){return '<input class="ka-s ka-ed" data-act="'+act+'" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(v||'')+'" placeholder="'+(act==='ugp'?'program':'jídlo')+'">'}
-  return dl+'<div class="ka-cal'+(ADMIN?' ka-adm':'')+'"><div class="ka-ch"><span>Datum</span><span>Schůzka</span><span>Místo</span><span>Program</span><span>Jídlo</span><span>FB</span><span>Účast</span>'+(ADMIN?'<span></span>':'')+'</div>'+L.map(function(u,ix){
-    if(skip&&skip(u))return '';
+  return dl+'<div data-fk="'+key+'" class="ka-cal'+(ADMIN?' ka-adm':'')+'"><div class="ka-ch"><span>Datum</span><span>Schůzka</span><span>Místo</span>'+fh(key,'gp','Program')+fh(key,'gf','Jídlo')+'<span>FB</span>'+(key==='u'?'':fh(key,'att','Účast'))+''+(ADMIN?'<span></span>':'')+'</div>'+L.map(function(u,ix){
+    if(skip&&skip(u))return '';if(!u.najem&&!gpass(u,key))return '';
     var open=view.pres===u.id;
-    return (u.najem?'':'<div class="ka-cr"><span class="ka-cd">'+rd(u)+dpick(u,key,ix)+'</span><input class="ka-s ka-ed ka-cn" data-act="uname" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.name)+'" placeholder="Název schůzky"><input class="ka-s ka-ed ka-cl" data-act="uplace" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.place||'')+'" placeholder="místo">'+sel('ugp',ix,u.gProg)+sel('ugf',ix,u.gFood)+'<span class="ka-fb">'+(fbA(u)||'<input class="ka-s ka-ed" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="" placeholder="+" title="Vložit odkaz na FB událost">')+'</span><button type="button" class="ka-pb'+(open?' on':'')+'" data-act="pres" data-id="'+u.id+'">'+nn(u)+'</button>'+delBtn(key,ix)+(open?'<div class="ka-chk ka-cp"><label class="ka-fbl">FB událost <input class="ka-in" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.fb||'')+'" placeholder="vlož odkaz na událost"></label>'+S.members.map(function(m){return '<label><input type="checkbox" data-act="att" data-l="'+key+'" data-ix="'+ix+'" data-m="'+m.id+'"'+(u.att.indexOf(m.id)>=0?' checked':'')+'> '+esc(m.nick)+'</label>'}).join('')+'<div class="ka-gl"><label>Hosté (lidé mimo seznam členů) <input class="ka-in" type="number" min="0" data-act="guests" data-l="'+key+'" data-ix="'+ix+'" value="'+gst(u)+'"'+(ADMIN?'':' disabled')+'></label><span class="ka-muted">Celkem '+nn(u)+' lidí: '+u.att.length+' členů + '+gst(u)+' hostů</span></div></div>':'')+'</div>')}).join('')+'</div>';
+    return (u.najem?'':'<div class="ka-cr"><span class="ka-cd">'+rd(u)+dpick(u,key,ix)+'</span><input class="ka-s ka-ed ka-cn" data-act="uname" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.name)+'" placeholder="Název schůzky"><input class="ka-s ka-ed ka-cl" data-act="uplace" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.place||'')+'" placeholder="místo">'+gcell(u,key,ix,'gProg')+gcell(u,key,ix,'gFood')+'<span class="ka-fb">'+(fbA(u)||'<input class="ka-s ka-ed" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="" placeholder="+" title="Vložit odkaz na FB událost">')+'</span>'+(key==='u'?'':'<button type="button" class="ka-pb'+(open?' on':'')+'" data-act="pres" data-id="'+u.id+'">'+nn(u)+'</button>')+delBtn(key,ix)+(open?'<div class="ka-chk ka-cp"><label class="ka-fbl">FB událost <input class="ka-in" type="url" data-act="ufb" data-l="'+key+'" data-ix="'+ix+'" value="'+esc(u.fb||'')+'" placeholder="vlož odkaz na událost"></label>'+'<div class="ka-pn">'+(function(){var nm=live().filter(function(m){return active(m.id)&&u.att.indexOf(m.id)>=0});return nm.length?nm.map(function(m){return '<span class="ka-nm">'+esc(m.nick)+'</span>'}).join(''):'<span class="ka-muted">Žádní aktivní členové.</span>'})()+'</div>'+'<div class="ka-gl"><span class="ka-sm"><b>Neaktivní členové:</b> '+attSplit(u).ina+'</span><span class="ka-sm"><b>Bývalí členové:</b> '+attSplit(u).frm+'</span><span class="ka-sm"><b>Hosté:</b> '+gst(u)+'</span><span class="ka-sm"><b>Celkem:</b> '+nn(u)+'</span>'+(ADMIN?'<span class="ka-muted ka-gn">Účast se upravuje v Účetnictví tlačítkem „Vyúčtovat schůzku“.</span>':'')+'</div></div>':'')+'</div>')}).join('')+'</div>';
 }
 function arch(k,title,fn){var o=view.arch&&view.arch[k];return '<button type="button" class="ka-ah'+(o?' on':'')+'" data-act="arch" data-k="'+k+'"><span>'+(o?'▾':'▸')+'</span> '+title+'</button>'+(o?fn():'')}
+function agst(){if(!view.ag)view.ag={gp:{i:[],x:[]},gf:{i:[],x:[]}};return view.ag}
+function agcap(){var o={};['date','end','name','place'].forEach(function(k){var el=document.getElementById('ka-ad-'+k);if(el)o[k]=el.value});view.agv=o}
+function agBlock(f,label){var st=agst()[f],ms=live().slice().sort(function(a,b){return a.nick.localeCompare(b.nick,'cs')}).filter(function(m){return st.i.indexOf(m.id)<0});
+  var chips=st.i.map(function(id,ix){var m=mem(id);return m?'<span class="ka-gc'+(ix===0?' ka-g1':'')+'">'+esc(m.nick)+' <button type="button" class="ka-gcx" data-act="agdel" data-f="'+f+'" data-t="i" data-v="'+id+'" title="odebrat">×</button></span>':''}).join('')+st.x.map(function(t){return '<span class="ka-gc ka-gx">'+esc(t)+' <button type="button" class="ka-gcx" data-act="agdel" data-f="'+f+'" data-t="x" data-v="'+esc(t)+'" title="odebrat">×</button></span>'}).join('');
+  return '<div class="ka-addw ka-agb"><span class="ka-agl">'+label+'</span><div class="ka-agc">'+(chips||'<span class="ka-muted">nikdo</span>')+'</div><div class="ka-agr"><select data-act="agsel" data-f="'+f+'"><option value="">+ přidat člena z kontaktů…</option>'+ms.map(function(m){return '<option value="'+m.id+'">'+esc(m.nick)+'</option>'}).join('')+'</select><input type="text" id="ka-ad-x-'+f+'" placeholder="host / jiné jméno"><button type="button" class="ka-addb" data-act="agx" data-f="'+f+'">+ přidat</button></div></div>'}
+function gopts(){return '<option value="">–</option>'+live().slice().sort(function(a,b){return a.nick.localeCompare(b.nick,'cs')}).map(function(m){return '<option value="'+m.id+'">'+esc(m.nick)+'</option>'}).join('')}
 function addForm(k){
   if(!ADMIN)return '';
   if(k==='m'){
     if(view.add!=='m')return '<button type="button" class="ka-addb" data-act="addopen" data-k="m">+ Přidat člena</button>';
     return '<div class="ka-addf"><b>Nový člen</b><div class="ka-addg"><label class="ka-addw">Jméno a příjmení<input type="text" id="ka-ad-name" placeholder="Jméno Příjmení"></label><label>Přezdívka<input type="text" id="ka-ad-nick" placeholder="přezdívka"></label><label>E-mail<input type="email" id="ka-ad-email" placeholder="e-mail"></label><label>Telefon<input type="tel" id="ka-ad-phone" placeholder="+420 …"></label><label>Intolerance<input type="text" id="ka-ad-intol" placeholder="bez lepku…"></label></div><div class="ka-addbt"><button type="button" class="ka-addok" data-act="maddsave">Přidat</button><button type="button" data-act="addopen" data-k="m">Zrušit</button></div></div>'}
   if(view.add!==k)return '<button type="button" class="ka-addb" data-act="addopen" data-k="'+k+'">+ Přidat '+(k==='w'?'víkendovku':'schůzku')+'</button>';
-  var w=k==='w';
+  var w=k==='w',av=view.agv||{};
   return '<div class="ka-addf"><b>'+(w?'Nová víkendovka':'Nová schůzka')+'</b><div class="ka-addg">'
-   +'<label>'+(w?'Od':'Datum')+'<input type="date" id="ka-ad-date"></label>'+(w?'<label>Do<input type="date" id="ka-ad-end"></label>':'')
-   +'<label class="ka-addw">Název<input type="text" id="ka-ad-name" placeholder="'+(w?'Název víkendovky':'Název schůzky')+'"></label>'
-   +'<label>Místo<input type="text" id="ka-ad-place" placeholder="místo"></label>'
-   +(w?'':'<label>Program<input type="text" id="ka-ad-gp" placeholder="garant programu"></label><label>Jídlo<input type="text" id="ka-ad-gf" placeholder="garant jídla"></label>')
+   +'<label>'+(w?'Od':'Datum')+'<input type="date" id="ka-ad-date" value="'+esc(av.date||'')+'"></label>'+(w?'<label>Do<input type="date" id="ka-ad-end" value="'+esc(av.end||'')+'"></label>':'')
+   +'<label class="ka-addw">Název<input type="text" id="ka-ad-name" value="'+esc(av.name||'')+'" placeholder="'+(w?'Název víkendovky':'Název schůzky')+'"></label>'
+   +'<label>Místo<input type="text" id="ka-ad-place" value="'+esc(av.place||'')+'" placeholder="místo"></label>'
+   +(w?'':agBlock('gp','Program')+agBlock('gf','Jídlo'))
    +'</div><div class="ka-addbt"><button type="button" class="ka-addok" data-act="addsave" data-k="'+k+'">Přidat</button><button type="button" data-act="addopen" data-k="'+k+'">Zrušit</button></div></div>'}
 function rCal(){
   var up=S.weekends.filter(function(w){return w.future}).sort(function(a,b){return a.date<b.date?-1:1});
@@ -974,24 +1065,35 @@ function rCal(){
 }
 function vyList(kind){return kind==='w'?S.weekends.slice():S.past.filter(function(p){return !p.najem})}
 function vyInit(id,kind){kind=kind||'m';var p=vyList(kind).filter(function(x){return x.id===id})[0];var def=kind==='w'?(+(p&&p.cost)||0):80;
-  var v={kind:kind,id:id,def:def,sel:{},cust:{},vyd:p?(+p.vydaje||0):0,extra:p?(+p.pextra||0):0,charge:p?(p.charges?true:!(p.att&&p.att.length)):true};
+  var v={kind:kind,id:id,def:def,sel:{},cust:{},vyd:p?(+p.vydaje||0):0,extra:(p&&(p.charges||(p.att&&p.att.length)))?(+p.pextra||0):0,guests:(p&&(p.charges||(p.att&&p.att.length)))?gst(p):0,charge:p?(p.charges?true:!(p.att&&p.att.length)):true};
+  v.complete=p?!p.incomplete:true;
+  v.gar=[];if(p&&!p.charges&&!(p.att&&p.att.length)){(p.gpI||[]).concat(p.gfI||[]).forEach(function(id){if(v.gar.indexOf(id)<0)v.gar.push(id)})}
   if(p){(p.att||[]).forEach(function(m){var a=p.charges?(p.charges[m]!==undefined?p.charges[m]:def):p.pay?(p.pay[m]!==undefined?p.pay[m]:0):def;v.sel[m]=a;if(a!==def)v.cust[m]=true})}return v}
+function vamt(id){return view.vy.gar&&view.vy.gar.indexOf(id)>=0?0:view.vy.def}
 function vyTotals(){var v=view.vy,s=0,n=0;Object.keys(v.sel).forEach(function(m){s+=+v.sel[m]||0;n++});var pp=s+(+v.extra||0);return {s:s,p:pp,n:n,z:pp-(+v.vyd||0)}}
 function vyRefresh(){var t=vyTotals(),a=document.getElementById('ka-vyp'),b=document.getElementById('ka-vyz'),c=document.getElementById('ka-vyn');if(a)a.textContent=kc(t.p);if(c)c.textContent=t.n;if(b){b.textContent=kc(t.z);b.className=t.z<0?'neg':'pos'}}
+function vyWait(){var today=new Date().toISOString().slice(0,10),cut=new Date();cut.setFullYear(cut.getFullYear()-1);var cutIso=cut.toISOString().slice(0,10),L=[];
+  function ok(p,k){var dt=k==='w'?(p.end||p.date):p.date;if(dt>today)return false;if(p.incomplete)return true;return !p.vyuct&&!p.charges&&!(+p.prijmy)&&!(+p.vydaje)&&!(p.att&&p.att.length)&&!/zrušen|schůzka není/i.test(p.name||'')}
+  S.past.forEach(function(p){if(!p.najem&&ok(p,'m'))L.push({p:p,k:'m'})});S.weekends.forEach(function(p){if(ok(p,'w'))L.push({p:p,k:'w'})});
+  if(!L.length)return '';L.sort(function(a,b){return a.p.date<b.p.date?1:a.p.date>b.p.date?-1:0});
+  var rec=L.filter(function(x){return x.p.date>=cutIso}),old=L.filter(function(x){return x.p.date<cutIso});
+  function row(x){var p=x.p;return '<button type="button" class="ka-wrow" data-act="vywait" data-k="'+x.k+'" data-id="'+p.id+'"><span class="ka-wd">'+esc(fd(p.date))+'</span><span class="ka-wn">'+esc(p.name)+(x.k==='w'?' <span class="ka-muted">víkendovka</span>':'')+(p.incomplete?' <span class="ka-incb">⚠ neúplné</span>':'')+'</span><span class="ka-wa">'+nn(p)+' lidí ›</span></button>'}
+  return '<div class="ka-card ka-wait"><p><b>Čeká na vyúčtování</b> <span class="ka-muted">('+L.length+')</span></p>'+(rec.length?rec.map(row).join(''):'<p class="ka-muted">Za poslední rok nic.</p>')+(old.length?'<button type="button" class="ka-vyi" data-act="vyoldw">Starší než rok ('+old.length+') '+(view.woldw?'▴':'▾')+'</button>'+(view.woldw?old.map(row).join(''):''):'')+'</div>'}
 function vyBar(){
   var msg=view.vyok?'<div class="ka-card ka-vyok">✓ '+esc(view.vyok)+'</div>':'';
   if(!ADMIN)return '';
   if(view.vy)return msg+vyForm();
   if(view.vx)return msg+vxForm();
-  return msg+'<div class="ka-vybar"><button type="button" class="ka-addb ka-vyb" data-act="vyopen" data-k="m">Vyúčtovat schůzku</button><button type="button" class="ka-addb ka-vyb" data-act="vyopen" data-k="w">Vyúčtovat víkendovku</button><button type="button" class="ka-addb ka-vyb ka-vyb2" data-act="vxopen">Extra výdaj / příjem</button></div>'}
+  return msg+vyWait()+'<div class="ka-vybar"><button type="button" class="ka-addb ka-vyb" data-act="vyopen" data-k="m">Vyúčtovat schůzku</button><button type="button" class="ka-addb ka-vyb" data-act="vyopen" data-k="w">Vyúčtovat víkendovku</button><button type="button" class="ka-addb ka-vyb ka-vyb2" data-act="vxopen">Extra výdaj / příjem</button></div>'}
 function vxForm(){var x=view.vx;
-  return '<div class="ka-card ka-vyf"><p><b>Extra výdaj nebo příjem</b></p><div class="ka-vxg"><label>Datum<input class="ka-in" type="date" id="ka-vx-d" value="'+x.d+'"></label><label class="ka-vxw">Název<input class="ka-in" type="text" id="ka-vx-n" placeholder="např. Nájem Zelená" value="'+esc(x.n)+'"></label><label>Výdaj (Kč)<input class="ka-in" type="number" id="ka-vx-v" value="'+(x.v||'')+'" placeholder="0"></label><label>Příjem (Kč)<input class="ka-in" type="number" id="ka-vx-p" value="'+(x.p||'')+'" placeholder="0"></label></div><p class="ka-muted">Zadej, kolik se zaplatilo (výdaj) nebo kolik peněz přišlo (příjem). Řádek se objeví v tabulce níže.</p><div class="ka-addbt"><button type="button" class="ka-addok" data-act="vxsave">Přidat</button><button type="button" data-act="vxcancel">Zrušit</button></div></div>'}
+  return '<div class="ka-card ka-vyf"><p><b>'+(x.id?'Upravit extra výdaj nebo příjem':'Extra výdaj nebo příjem')+'</b></p><div class="ka-vxg"><label>Datum<input class="ka-in" type="date" id="ka-vx-d" value="'+x.d+'"></label><label class="ka-vxw">Název<input class="ka-in" type="text" id="ka-vx-n" placeholder="např. Nájem Zelená" value="'+esc(x.n)+'"></label><label>Výdaj (Kč)<input class="ka-in" type="number" id="ka-vx-v" value="'+(x.v||'')+'" placeholder="0"></label><label>Příjem (Kč)<input class="ka-in" type="number" id="ka-vx-p" value="'+(x.p||'')+'" placeholder="0"></label></div><p class="ka-muted">Zadej, kolik se zaplatilo (výdaj) nebo kolik peněz přišlo (příjem). Řádek se objeví v tabulce níže.</p><div class="ka-addbt"><button type="button" class="ka-addok" data-act="vxsave">'+(x.id?'Uložit':'Přidat')+'</button><button type="button" data-act="vxcancel">Zrušit</button></div></div>'}
 function vyForm(){
   var v=view.vy,kind=v.kind,ms=vyList(kind),t=vyTotals(),vcur=ms.filter(function(p){return p.id===v.id})[0];
   var opts=ms.map(function(p){return '<option value="'+p.id+'"'+(p.id===v.id?' selected':'')+'>'+(p.charges?'✓ ':'')+fd(p.date)+' – '+esc(p.name)+'</option>'}).join('');
-  var mm=S.members.slice().sort(function(a,b){return (active(b.id)?1:0)-(active(a.id)?1:0)});
-  var grid=mm.map(function(m){var on=v.sel[m.id]!==undefined;return '<div class="ka-vyr'+(on?' on':'')+'"><label><input type="checkbox" data-act="vyck" data-m="'+m.id+'"'+(on?' checked':'')+'> '+esc(m.nick)+'</label>'+(on?'<input class="ka-s ka-ed ka-num" type="number" data-act="vyamt" data-m="'+m.id+'" value="'+v.sel[m.id]+'" title="Částka v Kč">':'')+'</div>'}).join('');
-  return '<div class="ka-card ka-vyf"><p><b>'+(kind==='w'?'Vyúčtovat víkendovku':'Vyúčtovat schůzku')+'</b></p><div class="ka-vyh"><label>'+(kind==='w'?'Víkendovka':'Schůzka')+'<select class="ka-in" data-act="vyid">'+opts+'</select></label><label>Částka na osobu (Kč)<input class="ka-in" type="number" data-act="vydef" value="'+v.def+'"></label><label>Výdaje (Kč)<input class="ka-in" type="number" data-act="vyvyd" value="'+(+v.vyd||0)+'"></label><label>Ostatní příjmy (Kč)<input class="ka-in" type="number" data-act="vyex" value="'+(+v.extra||0)+'" title="Hotovost a platby, které nejsou zapsané u konkrétních členů"></label></div><p class="ka-muted">Zaškrtni, kdo byl přítomen. Částku u každého můžeš přepsat.'+(vcur&&vcur.charges?' <b>Tohle už je vyúčtované, uložením se původní platby přepíšou.</b>':'')+'</p><label class="ka-vych"><input type="checkbox" data-act="vych"'+(v.charge?' checked':'')+'> Strhnout částky z kont členů'+(v.charge?'':' <span class="ka-muted">(u starších akcí už jsou v kontech započítané, proto je to vypnuté)</span>')+'</label><div class="ka-vyq"><button type="button" data-act="vyact">Označit všechny aktivní</button><button type="button" data-act="vynone">Zrušit výběr</button></div><div class="ka-vyg">'+grid+'</div><p class="ka-vys">Vybráno <b id="ka-vyn">'+t.n+'</b> · Příjmy <b id="ka-vyp">'+kc(t.p)+'</b> · Zůstatek <b id="ka-vyz" class="'+(t.z<0?'neg':'pos')+'">'+kc(t.z)+'</b></p><div class="ka-addbt"><button type="button" class="ka-addok" data-act="vysave">Vyúčtovat</button><button type="button" data-act="vycancel">Zrušit</button></div></div>'}
+  var mm=live().slice().sort(function(a,b){return (active(b.id)?1:0)-(active(a.id)?1:0)});
+  function gr(arr){return arr.map(function(m){var on=v.sel[m.id]!==undefined;return '<div class="ka-vyr'+(on?' on':'')+'"><label><input type="checkbox" data-act="vyck" data-m="'+m.id+'"'+(on?' checked':'')+'> '+esc(m.nick)+'</label>'+(on?'<input class="ka-s ka-ed ka-num" type="number" data-act="vyamt" data-m="'+m.id+'" value="'+v.sel[m.id]+'" title="Částka v Kč">':'')+'</div>'}).join('')}
+  var gA=mm.filter(function(m){return active(m.id)||v.sel[m.id]!==undefined}),gI=mm.filter(function(m){return !(active(m.id)||v.sel[m.id]!==undefined)}),grid=gr(gA)+(gI.length?'</div><button type="button" class="ka-vyi" data-act="vyina">Neaktivní členové ('+gI.length+') '+(v.ina?'▴':'▾')+'</button>'+(v.ina?'<div class="ka-vyg">'+gr(gI):'<div class="ka-vyg" hidden>'):'');
+  return '<div class="ka-card ka-vyf"><p><b>'+(kind==='w'?'Vyúčtovat víkendovku':'Vyúčtovat schůzku')+'</b></p><div class="ka-vyh"><label>'+(kind==='w'?'Víkendovka':'Schůzka')+'<select class="ka-in" data-act="vyid">'+opts+'</select></label><label>Částka na osobu (Kč)<input class="ka-in" type="number" data-act="vydef" value="'+v.def+'"></label><label>Výdaje (Kč)<input class="ka-in" type="number" data-act="vyvyd" value="'+(+v.vyd||0)+'"></label><label>Hosté mimo Kapytolu (počet)<input class="ka-in" type="number" min="0" data-act="vygn" value="'+(+v.guests||0)+'" title="Kolik lidí mimo Kapytolu přišlo"></label><label>Vybráno od hostů (Kč)<input class="ka-in" type="number" data-act="vyex" value="'+(+v.extra||0)+'" title="Kolik peněz se od návštěvníků mimo Kapytolu vybralo"></label></div><p class="ka-muted">Zaškrtni, kdo byl přítomen. Částku u každého můžeš přepsat.'+(vcur&&vcur.charges?' <b>Tohle už je vyúčtované, uložením se původní platby přepíšou.</b>':'')+'</p><label class="ka-vych"><input type="checkbox" data-act="vych"'+(v.charge?' checked':'')+'> Strhnout částky z kont členů'+(v.charge?'':' <span class="ka-muted">(u starších akcí už jsou v kontech započítané, proto je to vypnuté)</span>')+'</label><div class="ka-vyq"><button type="button" data-act="vyact">Označit všechny aktivní</button><button type="button" data-act="vynone">Zrušit výběr</button></div><div class="ka-vyg">'+grid+'</div><p class="ka-vys">Vybráno <b id="ka-vyn">'+t.n+'</b> · Příjmy <b id="ka-vyp">'+kc(t.p)+'</b> · Zůstatek <b id="ka-vyz" class="'+(t.z<0?'neg':'pos')+'">'+kc(t.z)+'</b></p><label class="ka-vych ka-vyc"><input type="checkbox" data-act="vycomp"'+(v.complete?' checked':'')+'> Vyúčtování je úplné <span class="ka-muted">(odškrtni, pokud se k tomu ještě musí účetní vrátit – řádek bude označený)</span></label><div class="ka-addbt"><button type="button" class="ka-addok" data-act="vysave">Vyúčtovat</button><button type="button" data-act="vycancel">Zrušit</button></div></div>'}
 function rUcty(){
   var h=vyBar();
   var cut=new Date();cut.setFullYear(cut.getFullYear()-1);var cutIso=cut.toISOString().slice(0,10),today=new Date().toISOString().slice(0,10);
@@ -1002,8 +1104,9 @@ function rUcty(){
   var cum=+S.zstart||0;E.forEach(function(e){cum+=(+e.p.prijmy||0)-(+e.p.vydaje||0);e.z=cum;e.na=kHas(e.p)?cum+e.p.kto:null});
   E.reverse();
   function row(e){var p=e.p,ix=e.ix,l=e.k;
-    return '<div class="ka-acr"><span class="ka-cd">'+rd(p)+'</span><span class="ka-an2">'+esc(p.name)+(l==='w'?' <span class="ka-muted">víkendovka</span>':'')+(p.charges?' <span class="ka-vydone" title="Vyúčtováno">✓</span>':'')+'</span><span class="ka-an ka-r" data-t="Účast">'+nn(p)+'</span><label class="ka-an" data-t="Výdaje"><input class="ka-s ka-ed ka-r" type="number" data-act="vyd" data-l="'+l+'" data-ix="'+ix+'" value="'+(+p.vydaje||0)+'"></label><label class="ka-an" data-t="Příjmy"><input class="ka-s ka-ed ka-r" type="number" data-act="pri" data-l="'+l+'" data-ix="'+ix+'" value="'+(+p.prijmy||0)+'"></label><span class="ka-an ka-r '+(e.z<0?'neg':'pos')+'" data-t="Zůstatek"><b>'+kc(e.z)+'</b></span><span class="ka-an ka-r ka-na" data-t="Na účtu">'+(e.na===null?'<span class="ka-muted" title="Pro starší záznamy není k dispozici historie kont">–</span>':'<b>'+kc(e.na)+'</b>')+'</span>'+(ADMIN?'<span class="ka-acx">'+(p.najem?'':'<button type="button" class="ka-edb" data-act="vyedit" data-k="'+(l==='w'?'w':'m')+'" data-id="'+p.id+'" title="Upravit vyúčtování" aria-label="Upravit vyúčtování">✎</button>')+(l==='w'?'':'<button type="button" class="ka-del" data-act="del" data-l="p" data-ix="'+ix+'" title="Smazat" aria-label="Smazat">'+DELSVG+'</button>')+'</span>':'')+'</div>'}
-  function tbl(list){return '<div class="ka-cal ka-ac ka-acu'+(ADMIN?' ka-adm3':'')+'"><div class="ka-ach"><span>Datum</span><span>Schůzka</span><span class="ka-r">Účast</span><span class="ka-r">Výdaje</span><span class="ka-r">Příjmy</span><span class="ka-r">Zůstatek</span><span class="ka-r">Na účtu</span>'+(ADMIN?'<span></span>':'')+'</div>'+list.map(row).join('')+'</div>'}
+    var xe=ADMIN&&p.najem;
+    return '<div class="ka-acr'+(p.incomplete?' ka-inc':'')+'"><span class="ka-cd">'+rd(p)+'</span><span class="ka-an2">'+esc(p.name)+(l==='w'?' <span class="ka-muted">víkendovka</span>':'')+(p.incomplete?' <span class="ka-incb" title="Vyúčtování není úplné – účetní se k tomu musí vrátit">⚠ neúplné</span>':(p.charges?' <span class="ka-vydone" title="Vyúčtováno">✓</span>':''))+'</span><span class="ka-an ka-r" data-t="Účast">'+nn(p)+'</span><label class="ka-an" data-t="Výdaje"><input class="ka-s ka-ed ka-r" type="number" data-act="vyd" data-l="'+l+'" data-ix="'+ix+'" value="'+(+p.vydaje||0)+'"></label><label class="ka-an" data-t="Příjmy"><input class="ka-s ka-ed ka-r" type="number" data-act="pri" data-l="'+l+'" data-ix="'+ix+'" value="'+(+p.prijmy||0)+'"></label><span class="ka-an ka-r '+(((+p.prijmy||0)-(+p.vydaje||0))<0?'neg':'pos')+'" data-t="Výsledek"><b>'+(((+p.prijmy||0)-(+p.vydaje||0))>0?'+':'')+kc((+p.prijmy||0)-(+p.vydaje||0))+'</b></span><span class="ka-an ka-r '+(e.z<0?'neg':'pos')+'" data-t="Zůstatek"><b>'+kc(e.z)+'</b></span><span class="ka-an ka-r ka-na" data-t="Na účtu">'+(e.na===null?'<span class="ka-muted" title="Pro starší záznamy není k dispozici historie kont">–</span>':'<b>'+kc(e.na)+'</b>')+'</span>'+(ADMIN?'<span class="ka-acx">'+(p.najem?'<button type="button" class="ka-edb" data-act="vxedit" data-id="'+p.id+'" title="Upravit položku" aria-label="Upravit položku">✎</button>':'<button type="button" class="ka-edb" data-act="vyedit" data-k="'+(l==='w'?'w':'m')+'" data-id="'+p.id+'" title="Upravit vyúčtování" aria-label="Upravit vyúčtování">✎</button>')+(l==='w'?'':'<button type="button" class="ka-del" data-act="del" data-l="p" data-ix="'+ix+'" title="Smazat" aria-label="Smazat">'+DELSVG+'</button>')+'</span>':'')+'</div>'}
+  function tbl(list){return '<div class="ka-cal ka-ac ka-acu'+(ADMIN?' ka-adm3':'')+'"><div class="ka-ach"><span>Datum</span><span>Schůzka</span><span class="ka-r">Účast</span><span class="ka-r">Výdaje</span><span class="ka-r">Příjmy</span><span class="ka-r">Výsledek</span><span class="ka-r">Zůstatek</span><span class="ka-r">Na účtu</span>'+(ADMIN?'<span></span>':'')+'</div>'+list.map(row).join('')+'</div>'}
   var rec=E.filter(function(e){return e.p.date>=cutIso}),old=E.filter(function(e){return e.p.date<cutIso});
   h+='<p><b>Přehled za poslední rok</b> <span class="ka-muted">('+rec.length+')</span></p>'+tbl(rec);
   h+='<p class="ka-muted ka-unote"><b>Zůstatek</b> je kumulativní (příjmy − výdaje od začátku, start '+kc(+S.zstart||0)+'). <b>Na účtu</b> = zůstatek + konta členů + společný účet ('+kc(+S.spol||0)+') v den daného záznamu. Změna konta se promítne jen do pozdějších řádků; u starších záznamů historie dobíjení není, proto „–“.</p>';
@@ -1012,7 +1115,10 @@ function rUcty(){
 }
 function rKon(){
   var q=(view.q||'').toLowerCase();
-  var rows=S.members.filter(function(m){return !q||(m.name+m.nick+m.email+m.intol).toLowerCase().indexOf(q)>=0});
+  var rows=live().filter(function(m){return !q||(m.name+m.nick+m.email+m.intol).toLowerCase().indexOf(q)>=0});
+  var kk=q+'|'+live().length;
+  if(!view.kord||view.kord.k!==kk){view.kord={k:kk,ids:live().slice().sort(function(a,b){return (a.name||a.nick||'').localeCompare(b.name||b.nick||'','cs')||(a.nick||'').localeCompare(b.nick||'','cs')}).map(function(m){return m.id})}}
+  rows.sort(function(a,b){return view.kord.ids.indexOf(a.id)-view.kord.ids.indexOf(b.id)});
   var act=rows.filter(function(m){return active(m.id)}),ina=rows.filter(function(m){return !active(m.id)});
   function list(arr){return '<div class="ka-cal ka-ac ka-ack'+(ADMIN?' ka-adm2':'')+'"><div class="ka-ach"><span>Jméno</span><span>Přezdívka</span><span>E-mail</span><span>Telefon</span><span>Intolerance</span><span class="ka-r">Konto</span><span class="ka-r">Stav</span>'+(ADMIN?'<span></span>':'')+'</div>'+(arr.map(function(m){var a=active(m.id);return '<div class="ka-acr"><span class="ka-an2 ka-k1"><input class="ka-s ka-ed" type="text" data-act="mf" data-id="'+m.id+'" data-f="name" value="'+esc(m.name||'')+'" placeholder="jméno"></span><span class="ka-an2 ka-k2"><input class="ka-s ka-ed" type="text" data-act="mf" data-id="'+m.id+'" data-f="nick" value="'+esc(m.nick||'')+'" placeholder="přezdívka"></span><span class="ka-an2 ka-k3"><input class="ka-s ka-ed" type="email" data-act="mf" data-id="'+m.id+'" data-f="email" value="'+esc(m.email||'')+'" placeholder="e-mail"></span><span class="ka-an2 ka-k4"><input class="ka-s ka-ed" type="tel" data-act="mf" data-id="'+m.id+'" data-f="phone" value="'+esc(m.phone||'')+'" placeholder="telefon"></span><span class="ka-an2 ka-k5"><input class="ka-s ka-ed" type="text" data-act="mf" data-id="'+m.id+'" data-f="intol" value="'+esc(m.intol||'')+'" placeholder="intolerance"></span><span class="ka-r ka-k8 '+(((+m.nabito||0)-(+m.zaplaceno||0))<0?'neg':'pos')+'"><b>'+kc((+m.nabito||0)-(+m.zaplaceno||0))+'</b></span><span class="ka-r ka-k6"><span class="ka-pill '+(a?'on':'off')+'">'+(a?'aktivní':'neaktivní')+'</span></span>'+(ADMIN?'<button type="button" class="ka-del ka-k7" data-act="delm" data-id="'+m.id+'" title="Smazat kontakt" aria-label="Smazat kontakt">'+DELSVG+'</button>':'')+'</div>'}).join('')||'<div class="ka-acr"><span class="ka-muted">Nikdo.</span></div>')+'</div>'}
   return '<div class="ka-card"><input class="ka-in" type="search" data-act="search" placeholder="Hledat jméno, přezdívku, e-mail…" value="'+esc(view.q||'')+'"><p class="ka-muted">Stav se vyhodnocuje automaticky: neaktivní je, kdo byl za poslední 3 měsíce na nejvýše 1 schůzce.</p></div>'
@@ -1023,7 +1129,7 @@ function rKon(){
 
 function rVik(){
   if(view.wk){var w=S.weekends.filter(function(x){return x.id===view.wk})[0];if(w){var ix=S.weekends.indexOf(w);
-    return '<button type="button" class="ka-back" data-act="wkback">← Všechny víkendovky</button><div class="ka-card"><input class="ka-in ka-h" data-act="wf" data-ix="'+ix+'" data-f="name" value="'+esc(w.name)+'"><div class="ka-g2"><label>Od <input type="date" class="ka-in"'+(ADMIN?'':' disabled')+' data-act="wf" data-ix="'+ix+'" data-f="date" value="'+w.date+'"></label><label>Do <input type="date" class="ka-in"'+(ADMIN?'':' disabled')+' data-act="wf" data-ix="'+ix+'" data-f="end" value="'+w.end+'"></label></div><label class="ka-lab">Místo <input class="ka-in" data-act="wf" data-ix="'+ix+'" data-f="place" value="'+esc(w.place)+'"></label><label class="ka-lab">Popis <input class="ka-in" data-act="wf" data-ix="'+ix+'" data-f="desc" value="'+esc(w.desc)+'"></label></div><div class="ka-card"><p><b>Program</b></p><textarea class="ka-in" rows="5" data-act="wf" data-ix="'+ix+'" data-f="program">'+esc(w.program)+'</textarea></div><div class="ka-card"><p><b>Jídlo a rozpočet</b></p><label class="ka-lab">Jídlo <input class="ka-in" data-act="wf" data-ix="'+ix+'" data-f="food" value="'+esc(w.food)+'"></label><label class="ka-lab">Cena na osobu (Kč) <input class="ka-in" type="number" data-act="wf" data-ix="'+ix+'" data-f="cost" value="'+w.cost+'"></label></div><div class="ka-card"><p><b>Kdo jede ('+w.att.length+')</b></p><div class="ka-chk">'+S.members.map(function(m){return '<label><input type="checkbox" data-act="watt" data-ix="'+ix+'" data-m="'+m.id+'"'+(w.att.indexOf(m.id)>=0?' checked':'')+'> '+esc(m.nick)+'</label>'}).join('')+'</div></div><div class="ka-card"><p><b>Poznámky a vyhodnocení</b></p><textarea class="ka-in" rows="4" data-act="wf" data-ix="'+ix+'" data-f="notes">'+esc(w.notes)+'</textarea></div>';}}
+    return '<button type="button" class="ka-back" data-act="wkback">← Všechny víkendovky</button><div class="ka-card"><input class="ka-in ka-h" data-act="wf" data-ix="'+ix+'" data-f="name" value="'+esc(w.name)+'"><div class="ka-g2"><label>Od <input type="date" class="ka-in"'+(ADMIN?'':' disabled')+' data-act="wf" data-ix="'+ix+'" data-f="date" value="'+w.date+'"></label><label>Do <input type="date" class="ka-in"'+(ADMIN?'':' disabled')+' data-act="wf" data-ix="'+ix+'" data-f="end" value="'+w.end+'"></label></div><label class="ka-lab">Místo <input class="ka-in" data-act="wf" data-ix="'+ix+'" data-f="place" value="'+esc(w.place)+'"></label><label class="ka-lab">Popis <input class="ka-in" data-act="wf" data-ix="'+ix+'" data-f="desc" value="'+esc(w.desc)+'"></label></div><div class="ka-card"><p><b>Program</b></p><textarea class="ka-in" rows="5" data-act="wf" data-ix="'+ix+'" data-f="program">'+esc(w.program)+'</textarea></div><div class="ka-card"><p><b>Jídlo a rozpočet</b></p><label class="ka-lab">Jídlo <input class="ka-in" data-act="wf" data-ix="'+ix+'" data-f="food" value="'+esc(w.food)+'"></label><label class="ka-lab">Cena na osobu (Kč) <input class="ka-in" type="number" data-act="wf" data-ix="'+ix+'" data-f="cost" value="'+w.cost+'"></label></div><div class="ka-card"><p><b>Kdo jede ('+w.att.length+')</b></p><div class="ka-chk">'+live().map(function(m){return '<label><input type="checkbox" data-act="watt" data-ix="'+ix+'" data-m="'+m.id+'"'+(w.att.indexOf(m.id)>=0?' checked':'')+'> '+esc(m.nick)+'</label>'}).join('')+'</div></div><div class="ka-card"><p><b>Poznámky a vyhodnocení</b></p><textarea class="ka-in" rows="4" data-act="wf" data-ix="'+ix+'" data-f="notes">'+esc(w.notes)+'</textarea></div>';}}
   var up=S.weekends.filter(function(w){return w.future}),ol=S.weekends.filter(function(w){return !w.future});
   function card(w){return '<button type="button" class="ka-row ka-wk" data-act="wkopen" data-id="'+w.id+'"><div class="ka-t"><span class="ka-n">'+esc(w.name)+'</span><span class="ka-d">'+rd(w)+' · '+esc(w.place)+' · '+nn(w)+' lidí</span></div><span>›</span></button>'}
   return '<div class="ka-btns">'+(ADMIN?'<button type="button" class="pri" data-act="wknew">+ Nová víkendovka ze šablony</button>':'')+'</div><p><b>Co nás čeká</b></p><div class="ka-list">'+(up.map(card).join('')||'<p class="ka-muted">Nic zatím.</p>')+'</div><p><b>Historie</b></p><div class="ka-list">'+ol.map(card).join('')+'</div>';
@@ -1037,8 +1143,8 @@ function rVyz(){
   var cur=S.vyzva,days=31,sel=view.vyz;
   var h='<div class="ka-seg"><button type="button" class="'+(!sel?'on':'')+'" data-act="vyzsel" data-v="">Tento měsíc</button>'+cur.archive.map(function(a){return '<button type="button" class="'+(sel===a.month?'on':'')+'" data-act="vyzsel" data-v="'+a.month+'">'+a.month+'</button>'}).join('')+'</div>';
   if(sel){var a=cur.archive.filter(function(x){return x.month===sel})[0];
-    return h+'<div class="ka-card"><p><b>'+esc(a.title)+'</b> · '+a.month+'</p></div><div class="ka-tw"><table class="ka-table"><thead><tr><th>Člen</th><th>Splněno dní</th></tr></thead><tbody>'+S.members.map(function(m){return '<tr><td>'+esc(m.nick)+'</td><td>'+(a.done[m.id]||0)+' / 30</td></tr>'}).join('')+'</tbody></table></div>';}
-  h+='<p class="ka-muted">Každý si napíše svou výzvu a odškrtává splněné dny. Měsíc: '+cur.month+'.</p><div class="ka-list">'+S.members.map(function(m){var e=cur.entries[m.id]||(cur.entries[m.id]={text:'',done:[]});var n=e.done.length;
+    return h+'<div class="ka-card"><p><b>'+esc(a.title)+'</b> · '+a.month+'</p></div><div class="ka-tw"><table class="ka-table"><thead><tr><th>Člen</th><th>Splněno dní</th></tr></thead><tbody>'+live().map(function(m){return '<tr><td>'+esc(m.nick)+'</td><td>'+(a.done[m.id]||0)+' / 30</td></tr>'}).join('')+'</tbody></table></div>';}
+  h+='<p class="ka-muted">Každý si napíše svou výzvu a odškrtává splněné dny. Měsíc: '+cur.month+'.</p><div class="ka-list">'+live().map(function(m){var e=cur.entries[m.id]||(cur.entries[m.id]={text:'',done:[]});var n=e.done.length;
     return '<div class="ka-row ka-vy"><div class="ka-t"><span class="ka-n">'+esc(m.nick)+' <span class="ka-muted">'+n+' / '+days+'</span></span><input class="ka-in" data-act="vtext" data-m="'+m.id+'" value="'+esc(e.text)+'" placeholder="Moje výzva…"><div class="ka-days">'+Array.apply(null,Array(days)).map(function(_,i){var dn=i+1;return '<button type="button" class="'+(e.done.indexOf(dn)>=0?'on':'')+'" data-act="vday" data-m="'+m.id+'" data-d="'+dn+'">'+dn+'</button>'}).join('')+'</div></div></div>'}).join('')+'</div>';
   return h;
 }
@@ -1052,7 +1158,7 @@ function rDok(){
 var LOCKED={plan:1,vik:1,vyz:1,nab:1,dok:1};
 function rLocked(){return '<div class="ka-lock ka-lockmsg"><h3>🔒 Tato záložka je zatím zamknutá</h3><p class="ka-muted">Zatím je dostupná jen s admin přístupem.</p></div>'}
 
-var RO_EDIT=['planidea','plangar','uname','uplace','ugp','ugf','ufb','att','guests','vyd','pri','nab','zap','choose','wf','watt','mf'],RO_BTN=['evaluate','unevaluate','demovotes','clearvotes','fillplan','reset','wknew','nabadd','nabdel','dokadd','dokdel','delm','del','vyedit','vyopen','vxopen','vxsave','addopen'];
+var RO_EDIT=['gpck','planidea','plangar','uname','uplace','ugp','ugf','ufb','att','guests','vyd','pri','nab','zap','choose','wf','watt','mf'],RO_BTN=['vywait','vyoldw','vyina','vxedit','agdel','agx','gpxadd','gpopen','gpxdel','evaluate','unevaluate','demovotes','clearvotes','fillplan','reset','wknew','nabadd','nabdel','dokadd','dokdel','delm','del','vyedit','vyopen','vxopen','vxsave','addopen'];
 function applyRO(){
   root.classList.toggle('ka-ro',!ADMIN);
   if(ADMIN)return;
@@ -1066,8 +1172,8 @@ function render(){
   var body;
   switch(tab){case'plan':body=FULL?rPlan():rLocked();break;case'cal':body=rCal();break;case'ucty':body=rUcty();break;case'kon':body=rKon();break;case'vik':body=FULL?rVik():rLocked();break;case'inf':body=rInf();break;case'vyz':body=FULL?rVyz():rLocked();break;case'nab':body=FULL?rNab():rLocked();break;case'dok':body=FULL?rDok():rLocked();break}
   var keep=root.querySelector('.ka-search');var st=window.pageYOffset;
-  root.innerHTML=banner()+tabsHtml()+'<div class="ka-body">'+body+'</div>'+(view.cf?'<div class="ka-cfw"><div class="ka-cf" role="alertdialog"><p>'+esc(view.cf.msg)+'</p><div class="ka-cfb"><button type="button" class="ka-cfy" data-act="cfok">Potvrdit</button><button type="button" data-act="cfno">Zrušit</button></div></div></div>':'');
-  applyRO();
+  root.innerHTML=banner()+tabsHtml()+'<div class="ka-body">'+body+'</div>'+(view.cf?'<div class="ka-cfw"><div class="ka-cf" role="alertdialog"><p>'+esc(view.cf.msg)+'</p><div class="ka-cfb"><button type="button" class="ka-cfy" data-act="cfok">Potvrdit</button><button type="button" data-act="cfno">Zrušit</button></div></div></div>':'')+(view.gpk?gpPopup():'');
+  applyRO();fixCols();gpBind();
   var s=root.querySelector('[data-act="search"]');if(s&&view._focus){s.focus();s.setSelectionRange(s.value.length,s.value.length)}
 }
 
@@ -1077,16 +1183,28 @@ function onClick(e){
   var ckey=a+'|'+(b.dataset.id||'')+'|'+(b.dataset.l||'')+'|'+(b.dataset.ix||'');
   var confirm=function(msg){if(view.cf&&view.cf.key===ckey&&view.cf.ok){view.cf=null;return true}view.cf={key:ckey,msg:msg,ok:false,data:JSON.parse(JSON.stringify(b.dataset))};render();return false};
   if(!ADMIN&&RO_BTN.indexOf(a)>=0)return;
-  if(['me','planidea','plangar','uname','ugp','ugf','att','vyd','pri','nab','zap','search','wf','watt','choose','vtext'].indexOf(a)>=0&&b.tagName!=='BUTTON')return;
+  if(['me','gpck','flt','agsel','planidea','plangar','uname','ugp','ugf','att','vyd','pri','nab','zap','search','wf','watt','choose','vtext'].indexOf(a)>=0&&b.tagName!=='BUTTON')return;
   switch(a){
     case'cfok':var cfc=view.cf;if(!cfc)return;cfc.ok=true;var cfb={dataset:cfc.data,tagName:'BUTTON'};onClick({target:{closest:function(){return cfb}}});return;
     case'cfno':view.cf=null;break;
+    case'gpopen':view.gpq='';view.gpk={l:b.dataset.l,ix:+b.dataset.ix,f:b.dataset.f};break;
+    case'gpdone':view.gpk=null;break;
+    case'agdel':if(!ADMIN)return;agcap();var ast=agst()[b.dataset.f];if(b.dataset.t==='i')ast.i=ast.i.filter(function(x){return x!==b.dataset.v});else ast.x=ast.x.filter(function(x){return x!==b.dataset.v});break;
+    case'agx':if(!ADMIN)return;agcap();var axi=document.getElementById('ka-ad-x-'+b.dataset.f),axv=axi?axi.value.trim():'';if(axv){var ast2=agst()[b.dataset.f];if(ast2.x.indexOf(axv)<0)ast2.x.push(axv)}break;
+    case'gpxadd':if(!ADMIN)return;var gk3=view.gpk,gxi=document.getElementById('ka-gpx'),gxv=gxi?gxi.value.trim():'';if(gk3&&gxv){var go3=(gk3.l==='p'?S.past:gk3.l==='w'?S.weekends:S.upcoming)[gk3.ix];if(go3){var K3=gk(gk3.f),arr3=garr(go3,K3[1]).slice();if(arr3.indexOf(gxv)<0)arr3.push(gxv);go3[K3[1]]=arr3;if(go3[K3[0]]===undefined)go3[K3[0]]=[];go3[gk3.f]=gtxt(go3,gk3.f)}}break;
+    case'gpxdel':var gk2=view.gpk;if(gk2){var go2=(gk2.l==='p'?S.past:gk2.l==='w'?S.weekends:S.upcoming)[gk2.ix];if(go2){var KK=gk(gk2.f),tt=b.dataset.t,vv=b.dataset.v;if(tt==='i')go2[KK[0]]=go2[KK[0]].filter(function(x){return x!==vv});else{var ky=tt==='u'?KK[2]:KK[1];go2[ky]=garr(go2,ky).filter(function(x){return x!==vv})}go2[gk2.f]=gtxt(go2,gk2.f);save()}}break;
+    case'fltclear':view.fl=view.fl||{};view.fl[b.dataset.l]={att:'',gp:'',gf:''};if(view.fo)view.fo[b.dataset.l]={};break;
+    case'fopen':view.fo=view.fo||{};var fk=view.fo[b.dataset.l]=view.fo[b.dataset.l]||{};fk[b.dataset.f]=!fk[b.dataset.f];if(!fk[b.dataset.f])gfilt(b.dataset.l)[b.dataset.f]='';break;
     case'vyopen':var vk=b.dataset.k==='w'?'w':'m',vl=vyList(vk).filter(function(o){return vk==='m'||(o.end||o.date)<=new Date().toISOString().slice(0,10)})[0];view.vx=null;view.vyok='';view.vy=vyInit(vl?vl.id:'',vk);break;
     case'vyedit':view.vx=null;view.vyok='';view.vy=vyInit(b.dataset.id,b.dataset.k==='w'?'w':'m');var ovl=document.getElementById('cl');if(ovl)ovl.scrollTop=0;window.scrollTo(0,0);break;
+    case'vywait':if(!ADMIN)return;view.vx=null;view.vyok='';view.vy=vyInit(b.dataset.id,b.dataset.k==='w'?'w':'m');var ovw=document.getElementById('cl');if(ovw)ovw.scrollTop=0;window.scrollTo(0,0);break;
+    case'vyoldw':view.woldw=!view.woldw;break;
+    case'vyina':if(view.vy)view.vy.ina=!view.vy.ina;break;
     case'vycancel':view.vy=null;break;
-    case'vyact':S.members.forEach(function(m){if(active(m.id)&&view.vy.sel[m.id]===undefined)view.vy.sel[m.id]=view.vy.def});break;
+    case'vyact':live().forEach(function(m){if(active(m.id)&&view.vy.sel[m.id]===undefined)view.vy.sel[m.id]=vamt(m.id)});break;
     case'vynone':view.vy.sel={};view.vy.cust={};break;
     case'vxopen':view.vy=null;view.vyok='';view.vx={d:new Date().toISOString().slice(0,10),n:'',v:'',p:''};break;
+    case'vxedit':if(!ADMIN)return;var xe2=S.past.filter(function(o){return o.id===b.dataset.id})[0];if(!xe2)return;view.vy=null;view.vyok='';view.vx={id:xe2.id,d:xe2.date,n:xe2.name,v:xe2.vydaje||'',p:xe2.prijmy||''};var ov2=document.getElementById('cl');if(ov2)ov2.scrollTop=0;window.scrollTo(0,0);break;
     case'vxcancel':view.vx=null;break;
     case'vxsave':
       if(!ADMIN||!view.vx)return;
@@ -1095,6 +1213,7 @@ function onClick(e){
       if(!xd){document.getElementById('ka-vx-d').focus();return}
       if(!xn){document.getElementById('ka-vx-n').focus();return}
       if(!xv&&!xp){document.getElementById('ka-vx-v').focus();return}
+      if(view.vx.id){var ex=S.past.filter(function(o){return o.id===view.vx.id})[0];if(ex){ex.date=xd;ex.name=xn;ex.vydaje=xv;ex.prijmy=xp;S.past.sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0});view.vyok='Uloženo: '+xn+' ('+fd(xd)+').';view.vx=null;save();break}}
       var xo={id:'x'+Date.now(),date:xd,name:xn,place:'',gProg:'',gFood:'',att:[],cnt:0,vydaje:xv,prijmy:xp,najem:true};var xk=kBase(xo);if(xk!==null&&xk!==undefined)xo.kto=xk;S.past.push(xo);
       S.past.sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0});
       view.vyok='Přidáno: '+xn+' ('+fd(xd)+')'+(xv?', výdaj '+kc(xv):'')+(xp?', příjem '+kc(xp):'')+'.';
@@ -1105,11 +1224,13 @@ function onClick(e){
       var vp=vL.filter(function(x){return x.id===view.vy.id})[0];if(!vp)return;
       var vt=vyTotals(),old=vp.charges||{},kb=kTot(),oldSum=0;Object.keys(old).forEach(function(m){oldSum+=+old[m]||0});
       Object.keys(old).forEach(function(m){var mm=mem(m);if(mm)mm.zaplaceno=(+mm.zaplaceno||0)-(+old[m]||0)});
+      if(view.vy.complete===false)vp.incomplete=true;else delete vp.incomplete;
+      vp.vyuct=true;
       delete vp.charges;if(view.vy.charge){vp.charges={};Object.keys(view.vy.sel).forEach(function(m){var a=+view.vy.sel[m]||0;vp.charges[m]=a;var mm=mem(m);if(mm)mm.zaplaceno=(+mm.zaplaceno||0)+a})}
       var newSum=0;Object.keys(vp.charges||{}).forEach(function(m){newSum+=+vp.charges[m]||0});
       if(!kHas(vp)){if(kLater(vp.date,vp)){var pv=kPrev(vp.date,vp);if(pv!==null)vp.kto=pv-oldSum}else vp.kto=kb}
       kShift(vp.date,oldSum-newSum);
-      if(vp.guests===undefined)vp.guests=Math.max(0,(+vp.cnt||0)-(vp.att||[]).length);vp.att=Object.keys(view.vy.sel);vp.cnt=vp.att.length+vp.guests;vp.prijmy=vt.p;vp.pextra=+view.vy.extra||0;if(view.vy.charge)delete vp.pay;else{vp.pay={};Object.keys(view.vy.sel).forEach(function(m){vp.pay[m]=+view.vy.sel[m]||0})}vp.vydaje=+view.vy.vyd||0;
+      vp.guests=Math.max(0,Math.round(+view.vy.guests||0));vp.att=Object.keys(view.vy.sel);vp.cnt=vp.att.length+vp.guests;vp.prijmy=vt.p;vp.pextra=+view.vy.extra||0;if(view.vy.charge)delete vp.pay;else{vp.pay={};Object.keys(view.vy.sel).forEach(function(m){vp.pay[m]=+view.vy.sel[m]||0})}vp.vydaje=+view.vy.vyd||0;
       if(view.vy.kind==='w')vp.cost=view.vy.def;
       view.vyok=(view.vy.kind==='w'?'Víkendovka „':'Schůzka „')+vp.name+'“ ('+fd(vp.date)+') je vyúčtovaná: '+vt.n+' lidí, příjmy '+kc(vt.p)+', výdaje '+kc(vp.vydaje)+'. '+(view.vy.charge?'Konta přítomných jsou přepočítaná.':'Konta zůstala beze změny.');
       view.vy=null;save();break;
@@ -1117,9 +1238,9 @@ function onClick(e){
     case'maddsave':if(!ADMIN)return;var gm=function(id){var el=document.getElementById(id);return el?el.value.trim():''};var mn=gm('ka-ad-name');if(!mn){document.getElementById('ka-ad-name').focus();return}
       S.members.push({id:'m'+Date.now(),name:mn,nick:gm('ka-ad-nick')||mn.split(/\s+/)[0],email:gm('ka-ad-email'),phone:gm('ka-ad-phone'),intol:gm('ka-ad-intol'),nabito:0,zaplaceno:0});
       S.members.sort(function(x,y){return x.nick.localeCompare(y.nick,'cs')});view.add=null;view.arch=view.arch||{};view.arch.ina=true;save();break;
-    case'delm':if(!ADMIN)return;var dm=mem(b.dataset.id);if(!dm)return;if(!confirm('Smazat kontakt „'+dm.nick+'“ ('+dm.name+')? Tuto akci nelze vrátit.'))return;S.members=S.members.filter(function(m){return m.id!==dm.id});[S.upcoming,S.past,S.weekends].forEach(function(L){L.forEach(function(o){if(o.att){var p=o.att.indexOf(dm.id);if(p>=0)o.att.splice(p,1)}})});if(S.me===dm.id)S.me=S.members[0]?S.members[0].id:'';save();break;
+    case'delm':if(!ADMIN)return;var dm=mem(b.dataset.id);if(!dm)return;if(!confirm('Smazat údaje člena „'+dm.nick+'“ ('+dm.name+')? Jméno, e-mail, telefon i intolerance se nenávratně vymažou a člen zmizí z kontaktů. Jeho účast na starých schůzkách zůstane jen jako počet bývalých členů. Tuto akci nelze vrátit.'))return;dm.status='former';dm.name='Bývalý člen';dm.nick='Bývalý člen';dm.email='';dm.phone='';dm.intol='';if(S.me===dm.id){var nl=live()[0];S.me=nl?nl.id:''}save();break;
     case'del':if(!ADMIN)return;var DL=b.dataset.l==='p'?S.past:b.dataset.l==='w'?S.weekends:S.upcoming,DO=DL[+b.dataset.ix];if(!DO)return;if(!confirm('Smazat „'+DO.name+'“ ('+DO.date+')? Tuto akci nelze vrátit.'))return;if(DO.charges)Object.keys(DO.charges).forEach(function(m){var mm=mem(m);if(mm)mm.zaplaceno=(+mm.zaplaceno||0)-(+DO.charges[m]||0)});DL.splice(+b.dataset.ix,1);if(DO.charges){var dsum=0;Object.keys(DO.charges).forEach(function(m){dsum+=+DO.charges[m]||0});kShift(DO.date,dsum)}if(view.pres===DO.id)view.pres=null;if(view.wk===DO.id)view.wk=null;save();break;
-    case'addopen':if(!ADMIN)return;view.add=(view.add===b.dataset.k)?null:b.dataset.k;break;
+    case'addopen':if(!ADMIN)return;view.ag=null;view.agv=null;view.add=(view.add===b.dataset.k)?null:b.dataset.k;break;
     case'addsave':
       if(!ADMIN)return;
       var ak=b.dataset.k,g=function(id){var el=document.getElementById(id);return el?el.value.trim():''};
@@ -1130,17 +1251,17 @@ function onClick(e){
       if(ak==='w'){var ae=g('ka-ad-end');if(!ae||ae<ad)ae=ad;
         S.weekends.push({id:aid,name:an,date:ad,end:ae,place:g('ka-ad-place'),desc:'',future:ae>=today,program:'',food:'',gProg:'',gFood:'',cost:0,att:[],cnt:0,notes:''});
         S.weekends.sort(function(x,y){return x.date<y.date?1:x.date>y.date?-1:0})}
-      else{var no={id:aid,date:ad,name:an,place:g('ka-ad-place'),gProg:g('ka-ad-gp'),gFood:g('ka-ad-gf'),att:[],cnt:0,vydaje:0,prijmy:0};
+      else{var no={id:aid,date:ad,name:an,place:g('ka-ad-place'),gProg:'',gFood:'',gpI:agst().gp.i.slice(),gfI:agst().gf.i.slice(),gpX:agst().gp.x.slice(),gfX:agst().gf.x.slice(),gpU:[],gfU:[],att:[],cnt:0,vydaje:0,prijmy:0};no.gProg=gtxt(no,'gProg');no.gFood=gtxt(no,'gFood');
         if(ad>=today){S.upcoming.push(no);S.upcoming.sort(function(x,y){return x.date<y.date?-1:x.date>y.date?1:0})}
         else{S.past.push(no);S.past.sort(function(x,y){return x.date<y.date?1:x.date>y.date?-1:0})}}
-      view.add=null;save();break;
-    case'tab':tab=b.dataset.v;view.wk=null;break;
+      view.add=null;view.ag=null;view.agv=null;save();break;
+    case'tab':tab=b.dataset.v;view.wk=null;view.kord=null;break;
     case'view':view[b.dataset.k]=b.dataset.v;break;
     case'vote':var m=S.votes[S.me]||(S.votes[S.me]={});m[b.dataset.i]=(m[b.dataset.i]===+b.dataset.n)?0:+b.dataset.n;if(!m[b.dataset.i])delete m[b.dataset.i];save();break;
     case'fs':var el=document.getElementById('kaproj');if(el&&el.requestFullscreen)el.requestFullscreen();return;
     case'evaluate':if(!confirm('Vyhodnotit hlasování? Výsledky se zobrazí všem.'))return;S.evaluated=true;S.chosen=S.ideas.map(function(i){return {i:i,s:score(i.id)}}).sort(function(a,b){return b.s.avg-a.s.avg}).slice(0,3).map(function(r){return r.i.id});save();break;
     case'unevaluate':S.evaluated=false;S.chosen=[];save();break;
-    case'demovotes':S.members.forEach(function(mm,ix){if(mm.id===S.me)return;var v=S.votes[mm.id]=S.votes[mm.id]||{};S.ideas.forEach(function(i,k){v[i.id]=1+((ix*5+k*3+ix*k)%3)})});save();break;
+    case'demovotes':live().forEach(function(mm,ix){if(mm.id===S.me)return;var v=S.votes[mm.id]=S.votes[mm.id]||{};S.ideas.forEach(function(i,k){v[i.id]=1+((ix*5+k*3+ix*k)%3)})});save();break;
     case'clearvotes':if(!confirm('Smazat všechny hlasy?'))return;S.votes={};S.evaluated=false;S.chosen=[];save();break;
     case'fillplan':var free=S.plan.filter(function(p){return !p.idea});S.chosen.forEach(function(id,k){if(free[k])free[k].idea=id});save();break;
     case'pres':view.pres=(view.pres===b.dataset.id)?null:b.dataset.id;break;
@@ -1173,18 +1294,22 @@ function onChange(e){
     case'impfile':if(!FULL)return;if(t.files&&t.files[0])importFile(t.files[0]);t.value='';return;
     case'mf':var mm=mem(t.dataset.id);if(mm)mm[t.dataset.f]=t.value.trim();break;
     case'vych':view.vy.charge=t.checked;break;
+    case'vycomp':view.vy.complete=t.checked;return;
     case'vyid':view.vy=vyInit(t.value,view.vy.kind);break;
-    case'vydef':var vd=+t.value||0;view.vy.def=vd;Object.keys(view.vy.sel).forEach(function(m){if(!view.vy.cust[m])view.vy.sel[m]=vd});break;
-    case'vyck':if(t.checked){view.vy.sel[t.dataset.m]=view.vy.def}else{delete view.vy.sel[t.dataset.m];delete view.vy.cust[t.dataset.m]}break;
+    case'vydef':var vd=+t.value||0;view.vy.def=vd;Object.keys(view.vy.sel).forEach(function(m){if(!view.vy.cust[m])view.vy.sel[m]=vamt(m)});break;
+    case'vyck':if(t.checked){view.vy.sel[t.dataset.m]=vamt(t.dataset.m)}else{delete view.vy.sel[t.dataset.m];delete view.vy.cust[t.dataset.m]}break;
     case'vyamt':view.vy.sel[t.dataset.m]=+t.value||0;view.vy.cust[t.dataset.m]=true;vyRefresh();return;
     case'vyvyd':view.vy.vyd=+t.value||0;vyRefresh();return;
+    case'vygn':view.vy.guests=Math.max(0,Math.round(+t.value||0));return;
     case'vyex':view.vy.extra=+t.value||0;vyRefresh();return;
     case'ufb':LL[ix].fb=t.value.trim();break;
     case'uplace':LL[ix].place=t.value;break;
     case'ugp':LL[ix].gProg=t.value;break;
     case'ugf':LL[ix].gFood=t.value;break;
-    case'att':var u=LL[ix],p=u.att.indexOf(t.dataset.m),g0=gst(u);if(t.checked&&p<0)u.att.push(t.dataset.m);if(!t.checked&&p>=0)u.att.splice(p,1);u.guests=g0;u.cnt=u.att.length+g0;break;
-    case'guests':var ug=LL[ix];ug.guests=Math.max(0,Math.round(+t.value||0));ug.cnt=ug.att.length+ug.guests;var pbn=root.querySelector('.ka-pb[data-id="'+ug.id+'"]');if(pbn)pbn.textContent=nn(ug);var sp=t.parentNode.nextSibling;if(sp)sp.textContent='Celkem '+nn(ug)+' lidí: '+ug.att.length+' členů + '+ug.guests+' hostů';break;
+    case'att':case'guests':return;
+    case'agsel':if(!t.value)return;agcap();var ast3=agst()[t.dataset.f];if(ast3.i.indexOf(t.value)<0)ast3.i.push(t.value);break;
+    case'gpck':var go=LL[ix],gf=t.dataset.f,gk=gf==='gProg'?'gpI':'gfI';if(!go)return;if(go[gk]===undefined)go[gk]=[];var gq=go[gk].indexOf(t.dataset.m);if(t.checked&&gq<0)go[gk].push(t.dataset.m);if(!t.checked&&gq>=0)go[gk].splice(gq,1);go[gf]=gtxt(go,gf);break;
+    case'flt':gfilt(t.dataset.l)[t.dataset.f]=t.value;render();return;
     case'vyd':(t.dataset.l==='w'?S.weekends:S.past)[ix].vydaje=+t.value||0;break;
     case'pri':(t.dataset.l==='w'?S.weekends:S.past)[ix].prijmy=+t.value||0;break;
     case'nab':S.members[ix].nabito=+t.value||0;break;
